@@ -1,0 +1,252 @@
+{
+ "B0_R3": {
+  "planes": 19,
+  "faces_by_dim": [
+   445,
+   1476,
+   1636,
+   606
+  ],
+  "euler_sum": -1,
+  "codewords": 14,
+  "equals_target": true,
+  "missing": [],
+  "extra": [],
+  "sets_nonempty": true,
+  "witness_points": {
+   "0": [
+    "-141601/56100",
+    "-19697/18700",
+    "-2019289/8789000"
+   ],
+   "a": [
+    "1783/2457000",
+    "-987/2000",
+    "21/20"
+   ],
+   "b": [
+    "-123853/112200",
+    "-4123/7480",
+    "-413/8000"
+   ],
+   "c": [
+    "101533171/97240000",
+    "-20677/37400",
+    "-81/1600"
+   ],
+   "ab": [
+    "-4981781/5049000",
+    "-987/2000",
+    "21/20"
+   ],
+   "ac": [
+    "9623/9750",
+    "-987/2000",
+    "21/20"
+   ],
+   "ax": [
+    "1783/2457000",
+    "-987/2000",
+    "0"
+   ],
+   "bc": [
+    "-4635968123/124686962400",
+    "-8237/14960",
+    "599933397171/207811604000"
+   ],
+   "by": [
+    "-123853/112200",
+    "-4123/7480",
+    "0"
+   ],
+   "cz": [
+    "2495539/2431000",
+    "-20677/37400",
+    "0"
+   ],
+   "abc": [
+    "6997669892178803/60805550643437600",
+    "131318714954003/2338675024747600",
+    "81867453999687/31587299035552"
+   ],
+   "abxy": [
+    "-4981781/5049000",
+    "-987/2000",
+    "0"
+   ],
+   "acxz": [
+    "9623/9750",
+    "-987/2000",
+    "0"
+   ],
+   "bcyz": [
+    "-35743/911625",
+    "5084551/4862000",
+    "0"
+   ]
+  },
+  "B0_is_C0_without_apex": true,
+  "B0_max_intersection_complete": true,
+  "codeword_at_m": "abc"
+ },
+ "B0_negative_controls": {
+  "lobe ceilings lowered by 2": {
+   "planes": 19,
+   "faces_by_dim": [
+    445,
+    1476,
+    1636,
+    606
+   ],
+   "euler_sum": -1,
+   "codewords": 13,
+   "equals_target": false,
+   "missing": [
+    "abc"
+   ],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "stick y thickened to |y|<1/10": {
+   "planes": 21,
+   "faces_by_dim": [
+    541,
+    1788,
+    1974,
+    728
+   ],
+   "euler_sum": -1,
+   "codewords": 17,
+   "equals_target": false,
+   "missing": [],
+   "extra": [
+    "y",
+    "aby",
+    "bcy"
+   ],
+   "sets_nonempty": true
+  }
+ },
+ "example_3_22_witnesses": {
+  "C24 u {1}, unbounded": {
+   "planes": 8,
+   "faces_by_dim": [
+    32,
+    120,
+    152,
+    65
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {1}, bounded": {
+   "planes": 14,
+   "faces_by_dim": [
+    160,
+    552,
+    638,
+    247
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {124}, unbounded": {
+   "planes": 10,
+   "faces_by_dim": [
+    60,
+    217,
+    264,
+    108
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {124}, bounded": {
+   "planes": 16,
+   "faces_by_dim": [
+    230,
+    783,
+    892,
+    340
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {56}, unbounded": {
+   "planes": 15,
+   "faces_by_dim": [
+    231,
+    788,
+    896,
+    340
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {56}, bounded": {
+   "planes": 21,
+   "faces_by_dim": [
+    579,
+    1912,
+    2106,
+    774
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {36}, unbounded": {
+   "planes": 15,
+   "faces_by_dim": [
+    231,
+    788,
+    896,
+    340
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  },
+  "C24 u {36}, bounded": {
+   "planes": 21,
+   "faces_by_dim": [
+    579,
+    1912,
+    2106,
+    774
+   ],
+   "euler_sum": -1,
+   "codewords": 11,
+   "equals_target": true,
+   "missing": [],
+   "extra": [],
+   "sets_nonempty": true
+  }
+ }
+}

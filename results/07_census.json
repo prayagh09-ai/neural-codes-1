@@ -1,0 +1,818 @@
+{
+ "table2_filters": {
+  "reduced and indecomposable (Table 2)": {
+   "4": {
+    "mic": 4,
+    "wheel": 3,
+    "unknown": 0
+   },
+   "5": {
+    "mic": 79,
+    "wheel": 36,
+    "unknown": 96
+   },
+   "6": {
+    "mic": 399,
+    "wheel": 118,
+    "unknown": 535
+   },
+   "7": {
+    "mic": 909,
+    "wheel": 159,
+    "unknown": 1169
+   },
+   "all": {
+    "mic": 1391,
+    "wheel": 316,
+    "unknown": 1800
+   }
+  },
+  "reduced only": {
+   "4": {
+    "mic": 20,
+    "wheel": 3,
+    "unknown": 14
+   },
+   "5": {
+    "mic": 197,
+    "wheel": 36,
+    "unknown": 172
+   },
+   "6": {
+    "mic": 581,
+    "wheel": 118,
+    "unknown": 633
+   },
+   "7": {
+    "mic": 1058,
+    "wheel": 159,
+    "unknown": 1231
+   },
+   "all": {
+    "mic": 1856,
+    "wheel": 316,
+    "unknown": 2050
+   }
+  },
+  "indecomposable only": {
+   "4": {
+    "mic": 57,
+    "wheel": 3,
+    "unknown": 20
+   },
+   "5": {
+    "mic": 224,
+    "wheel": 36,
+    "unknown": 174
+   },
+   "6": {
+    "mic": 564,
+    "wheel": 118,
+    "unknown": 599
+   },
+   "7": {
+    "mic": 1022,
+    "wheel": 159,
+    "unknown": 1181
+   },
+   "all": {
+    "mic": 1867,
+    "wheel": 316,
+    "unknown": 1974
+   }
+  },
+  "no filter": {
+   "4": {
+    "mic": 156,
+    "wheel": 3,
+    "unknown": 51
+   },
+   "5": {
+    "mic": 405,
+    "wheel": 36,
+    "unknown": 250
+   },
+   "6": {
+    "mic": 763,
+    "wheel": 118,
+    "unknown": 697
+   },
+   "7": {
+    "mic": 1176,
+    "wheel": 159,
+    "unknown": 1243
+   },
+   "all": {
+    "mic": 2500,
+    "wheel": 316,
+    "unknown": 2241
+   }
+  }
+ },
+ "unknown": {
+  "n": 1800,
+  "flagged": 63,
+  "flagged_by_file": {
+   "FourFac": 0,
+   "FiveFac": 3,
+   "SixFac": 18,
+   "SevenFac": 42
+  },
+  "share_of_unknown_by_facets": {
+   "4": "—",
+   "5": "3.1%",
+   "6": "3.4%",
+   "7": "3.6%",
+   "all": "3.5%"
+  },
+  "flagged_ids": {
+   "FourFac": [],
+   "FiveFac": [
+    499,
+    505,
+    511
+   ],
+   "SixFac": [
+    584,
+    585,
+    715,
+    734,
+    888,
+    1091,
+    1118,
+    1203,
+    1216,
+    1224,
+    1240,
+    1241,
+    1255,
+    1256,
+    1260,
+    1261,
+    1263,
+    1422
+   ],
+   "SevenFac": [
+    576,
+    679,
+    888,
+    943,
+    982,
+    1008,
+    1237,
+    1239,
+    1243,
+    1245,
+    1246,
+    1251,
+    1253,
+    1377,
+    1694,
+    1695,
+    1785,
+    1921,
+    1994,
+    2039,
+    2040,
+    2044,
+    2060,
+    2093,
+    2099,
+    2108,
+    2112,
+    2116,
+    2123,
+    2136,
+    2142,
+    2145,
+    2148,
+    2149,
+    2150,
+    2151,
+    2155,
+    2177,
+    2194,
+    2207,
+    2397,
+    2403
+   ]
+  },
+  "equals_appendix_A": true,
+  "flagged_detail": {
+   "FiveFac499": {
+    "codewords": 13,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "FiveFac505": {
+    "codewords": 12,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "FiveFac511": {
+    "codewords": 12,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "156",
+     "235"
+    ]
+   },
+   "SixFac584": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SixFac585": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SixFac715": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SixFac734": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "245"
+    ]
+   },
+   "SixFac888": {
+    "codewords": 14,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "236"
+    ]
+   },
+   "SixFac1091": {
+    "codewords": 13,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "245"
+    ]
+   },
+   "SixFac1118": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "124",
+     "346"
+    ]
+   },
+   "SixFac1203": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SixFac1216": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SixFac1224": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SixFac1240": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SixFac1241": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SixFac1255": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SixFac1256": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SixFac1260": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SixFac1261": {
+    "codewords": 14,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SixFac1263": {
+    "codewords": 14,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SixFac1422": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "145",
+     "235"
+    ]
+   },
+   "SevenFac576": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "146",
+     "234"
+    ]
+   },
+   "SevenFac679": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "146",
+     "234"
+    ]
+   },
+   "SevenFac888": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "245"
+    ]
+   },
+   "SevenFac943": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SevenFac982": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SevenFac1008": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "236"
+    ]
+   },
+   "SevenFac1237": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "135",
+     "245"
+    ]
+   },
+   "SevenFac1239": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "146",
+     "245"
+    ]
+   },
+   "SevenFac1243": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "146",
+     "245"
+    ]
+   },
+   "SevenFac1245": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "245"
+    ]
+   },
+   "SevenFac1246": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "245"
+    ]
+   },
+   "SevenFac1251": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "245"
+    ]
+   },
+   "SevenFac1253": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "245"
+    ]
+   },
+   "SevenFac1377": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "134",
+     "245"
+    ]
+   },
+   "SevenFac1694": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "135",
+     "346"
+    ]
+   },
+   "SevenFac1695": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "145",
+     "346"
+    ]
+   },
+   "SevenFac1785": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "245"
+    ]
+   },
+   "SevenFac1921": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "135",
+     "456"
+    ]
+   },
+   "SevenFac1994": {
+    "codewords": 21,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2039": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2040": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2044": {
+    "codewords": 21,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2060": {
+    "codewords": 21,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2093": {
+    "codewords": 22,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2099": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "235",
+     "346"
+    ]
+   },
+   "SevenFac2108": {
+    "codewords": 21,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2112": {
+    "codewords": 22,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2116": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2123": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2136": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SevenFac2142": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2145": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2148": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "123",
+     "156"
+    ]
+   },
+   "SevenFac2149": {
+    "codewords": 17,
+    "unreachable_ordered_pairs": 6,
+    "example_pair": [
+     "123",
+     "346"
+    ]
+   },
+   "SevenFac2150": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SevenFac2151": {
+    "codewords": 16,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SevenFac2155": {
+    "codewords": 15,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SevenFac2177": {
+    "codewords": 18,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "124",
+     "345"
+    ]
+   },
+   "SevenFac2194": {
+    "codewords": 19,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "256"
+    ]
+   },
+   "SevenFac2207": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "124",
+     "156"
+    ]
+   },
+   "SevenFac2397": {
+    "codewords": 20,
+    "unreachable_ordered_pairs": 4,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   },
+   "SevenFac2403": {
+    "codewords": 22,
+    "unreachable_ordered_pairs": 2,
+    "example_pair": [
+     "235",
+     "246"
+    ]
+   }
+  }
+ },
+ "mic_control": {
+  "n": 1391,
+  "flagged": 0,
+  "flagged_ids": []
+ },
+ "wheel_control": {
+  "n": 316,
+  "flagged": 315,
+  "n_five_to_seven_facets": 313,
+  "flagged_five_to_seven_facets": 312,
+  "missed": {
+   "FiveFac649": {
+    "codewords": 20,
+    "C": [
+     [],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      2,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      4,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      5
+     ],
+     [
+      1,
+      4,
+      5,
+      6
+     ],
+     [
+      1,
+      4,
+      6
+     ],
+     [
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ],
+     [
+      2,
+      4,
+      6
+     ],
+     [
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "literal_cross_check": true
+}

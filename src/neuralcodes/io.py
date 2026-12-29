@@ -38,5 +38,5 @@ def the_18():
 
 def the_40():
     """The 40 codes certified by the front obstruction (integer labels, apex ``0``)."""
-    return read_code_list(os.path.join(DATA, "codes_40_front.txt"), int_labels=True)
+    return read_code_list(os.path.join(DATA, "codes_40_front_obstruction.txt"), int_labels=True)
     

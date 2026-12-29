@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the report it accompanies."
+title: "convex-codes-L28: computations for counterexamples to Jeffs' conjecture on convex neural codes"
+authors:
+  - family-names: Prabhakar
+    given-names: Prayagh
+date-released: 2026-11-04
+preferred-citation:
+  type: report
+  title: "Counterexamples to Jeffs' Conjecture on Convex Neural Codes"
+  authors:
+    - family-names: Prabhakar
+      given-names: Prayagh
+  year: 2026
+  notes: "S.-T. Yau High School Science Award submission"

@@ -1,0 +1,1474 @@
+{
+ "description": "Exhaustive Delta(C)^4 wheel census (Section 6); counts per code from neuralcodes/wheel_census.py",
+ "fields": {
+  "P1TRIPLES": "ordered (s1,s2,s3) satisfying P(i)",
+  "P12": "ordered (s1,s2,s3,t) satisfying P(i) and P(ii)",
+  "PARTIAL": "partial wheels: P(i), P(ii), P(iii)\u00b0",
+  "P12_APEX": "P(i)&P(ii) tuples with rim {apex}",
+  "P12_EMPTYRIM": "P(i)&P(ii) tuples with empty rim",
+  "NSIG_RHO": "distinct (Tk(s1|t)|Tk(s3|t), Tk(s2|t)) among partial wheels",
+  "NSIG_SPR": "distinct (Tk(s1|t), Tk(s3|t), t, Tk(s2)) among partial wheels",
+  "SPROCKETS": "partial wheels with witnesses rho1, rho3 satisfying S(1)-S(3)",
+  "PARTIAL_WITHOUT_RHO": "partial wheels with no face rho as in the proof of Theorem 6.1"
+ },
+ "totals": {
+  "the_18": {
+   "P1TRIPLES": 22445370,
+   "P12": 2432797440,
+   "PARTIAL": 0,
+   "SPROCKETS": 0
+  },
+  "the_40": {
+   "P1TRIPLES": 159790920,
+   "P12": 35620096512,
+   "PARTIAL": 138240,
+   "SPROCKETS": 0
+  }
+ },
+ "codes": {
+  "C18_01": {
+   "n": 7,
+   "words": 12,
+   "faces": 64,
+   "apex": 1,
+   "P1TRIPLES": 45637,
+   "P12": 1479936,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_02": {
+   "n": 8,
+   "words": 12,
+   "faces": 80,
+   "apex": 1,
+   "P1TRIPLES": 68933,
+   "P12": 3303168,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_03": {
+   "n": 8,
+   "words": 12,
+   "faces": 96,
+   "apex": 1,
+   "P1TRIPLES": 259653,
+   "P12": 9088256,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_04": {
+   "n": 8,
+   "words": 12,
+   "faces": 120,
+   "apex": 1,
+   "P1TRIPLES": 420261,
+   "P12": 23475200,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_05": {
+   "n": 9,
+   "words": 12,
+   "faces": 112,
+   "apex": 1,
+   "P1TRIPLES": 282949,
+   "P12": 15081216,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_06": {
+   "n": 9,
+   "words": 12,
+   "faces": 128,
+   "apex": 1,
+   "P1TRIPLES": 473669,
+   "P12": 30393600,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_07": {
+   "n": 9,
+   "words": 12,
+   "faces": 96,
+   "apex": 1,
+   "P1TRIPLES": 92229,
+   "P12": 5871872,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_08": {
+   "n": 9,
+   "words": 12,
+   "faces": 184,
+   "apex": 1,
+   "P1TRIPLES": 2187685,
+   "P12": 135865344,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+  "C18_09": {
+   "n": 9,
+   "words": 12,
+   "faces": 136,
+   "apex": 1,
+   "P1TRIPLES": 443557,
+   "P12": 32596992,
+   "PARTIAL": 0,
+   "P12_APEX": 0,
+   "P12_EMPTYRIM": 0,
+   "NSIG_RHO": 0,
+   "NSIG_SPR": 0,
+   "SPROCKETS": 0,
+   "PARTIAL_WITHOUT_RHO": 0,
+   "time_s": 0.0,
+   "sprocket_tuples": []
+  },
+ "C18_10": {
+  "n": 10,
+  "words": 12,
+  "faces": 144,
+  "apex": 1,
+  "P1TRIPLES": 496965,
+  "P12": 40556288,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_11": {
+  "n": 10,
+  "words": 12,
+  "faces": 128,
+  "apex": 1,
+  "P1TRIPLES": 306245,
+  "P12": 21819648,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_12": {
+  "n": 10,
+  "words": 12,
+  "faces": 248,
+  "apex": 1,
+  "P1TRIPLES": 3955109,
+  "P12": 474485760,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_13": {
+  "n": 10,
+  "words": 12,
+  "faces": 200,
+  "apex": 1,
+  "P1TRIPLES": 2210981,
+  "P12": 174756864,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_14": {
+  "n": 10,
+  "words": 12,
+  "faces": 152,
+  "apex": 1,
+  "P1TRIPLES": 466853,
+  "P12": 42464256,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_15": {
+  "n": 11,
+  "words": 12,
+  "faces": 160,
+  "apex": 1,
+  "P1TRIPLES": 520261,
+  "P12": 51464448,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_16": {
+  "n": 11,
+  "words": 12,
+  "faces": 264,
+  "apex": 1,
+  "P1TRIPLES": 3978405,
+  "P12": 543147008,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_17": {
+  "n": 11,
+  "words": 12,
+  "faces": 216,
+  "apex": 1,
+  "P1TRIPLES": 2234277,
+  "P12": 214393856,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C18_18": {
+  "n": 12,
+  "words": 12,
+  "faces": 280,
+  "apex": 1,
+  "P1TRIPLES": 4001701,
+  "P12": 612553728,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_01": {
+  "n": 7,
+  "words": 14,
+  "faces": 76,
+  "apex": 1,
+  "P1TRIPLES": 65317,
+  "P12": 2857728,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_02": {
+  "n": 8,
+  "words": 14,
+  "faces": 92,
+  "apex": 1,
+  "P1TRIPLES": 86885,
+  "P12": 5180928,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_03": {
+  "n": 8,
+  "words": 14,
+  "faces": 108,
+  "apex": 1,
+  "P1TRIPLES": 279333,
+  "P12": 13664000,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_04": {
+  "n": 9,
+  "words": 14,
+  "faces": 124,
+  "apex": 1,
+  "P1TRIPLES": 300901,
+  "P12": 20101632,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_05": {
+  "n": 9,
+  "words": 14,
+  "faces": 140,
+  "apex": 1,
+  "P1TRIPLES": 493349,
+  "P12": 38167296,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_06": {
+  "n": 10,
+  "words": 14,
+  "faces": 156,
+  "apex": 1,
+  "P1TRIPLES": 514917,
+  "P12": 48719360,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_07": {
+  "n": 10,
+  "words": 14,
+  "faces": 172,
+  "apex": 1,
+  "P1TRIPLES": 707365,
+  "P12": 76367616,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_08": {
+  "n": 11,
+  "words": 14,
+  "faces": 188,
+  "apex": 1,
+  "P1TRIPLES": 728933,
+  "P12": 91034112,
+  "PARTIAL": 1152,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_09": {
+  "n": 8,
+  "words": 14,
+  "faces": 116,
+  "apex": 1,
+  "P1TRIPLES": 265733,
+  "P12": 15503232,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_10": {
+  "n": 9,
+  "words": 14,
+  "faces": 148,
+  "apex": 1,
+  "P1TRIPLES": 462469,
+  "P12": 40034688,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_11": {
+  "n": 9,
+  "words": 14,
+  "faces": 180,
+  "apex": 1,
+  "P1TRIPLES": 2033157,
+  "P12": 110933888,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_12": {
+  "n": 10,
+  "words": 14,
+  "faces": 212,
+  "apex": 1,
+  "P1TRIPLES": 2229893,
+  "P12": 204614016,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_13": {
+  "n": 9,
+  "words": 14,
+  "faces": 148,
+  "apex": 1,
+  "P1TRIPLES": 479749,
+  "P12": 41283456,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_14": {
+  "n": 10,
+  "words": 14,
+  "faces": 180,
+  "apex": 1,
+  "P1TRIPLES": 676485,
+  "P12": 78958976,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_15": {
+  "n": 10,
+  "words": 14,
+  "faces": 212,
+  "apex": 1,
+  "P1TRIPLES": 2247173,
+  "P12": 206968704,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_16": {
+  "n": 11,
+  "words": 14,
+  "faces": 244,
+  "apex": 1,
+  "P1TRIPLES": 2443909,
+  "P12": 313792896,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_17": {
+  "n": 10,
+  "words": 14,
+  "faces": 180,
+  "apex": 1,
+  "PITRIPLES": 693765,
+  "P12": 80760704,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_18": {
+  "n": 11,
+  "words": 14,
+  "faces": 212,
+  "apex": 1,
+  "PITRIPLES": 890501,
+  "P12": 131580288,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_19": {
+  "n": 11,
+  "words": 14,
+  "faces": 244,
+  "apex": 1,
+  "PITRIPLES": 2461189,
+  "P12": 316700544,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_20": {
+  "n": 12,
+  "words": 14,
+  "faces": 276,
+  "apex": 1,
+  "PITRIPLES": 2657925,
+  "P12": 436668800,
+  "PARTIAL": 2688,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_21": {
+  "n": 9,
+  "words": 14,
+  "faces": 172,
+  "apex": 1,
+  "PITRIPLES": 624421,
+  "P12": 67785984,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_22": {
+  "n": 10,
+  "words": 14,
+  "faces": 236,
+  "apex": 1,
+  "PITRIPLES": 2357285,
+  "P12": 282841344,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_23": {
+  "n": 10,
+  "words": 14,
+  "faces": 236,
+  "apex": 1,
+  "PITRIPLES": 2391845,
+  "P12": 285148416,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_24": {
+  "n": 11,
+  "words": 14,
+  "faces": 300,
+  "apex": 1,
+  "PITRIPLES": 4124709,
+  "P12": 724222208,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_25": {
+  "n": 11,
+  "words": 14,
+  "faces": 300,
+  "apex": 1,
+  "PITRIPLES": 4159269,
+  "P12": 728741120,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_26": {
+  "n": 12,
+  "words": 14,
+  "faces": 364,
+  "apex": 1,
+  "PITRIPLES": 5892133,
+  "P12": 1391833344,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_27": {
+  "n": 10,
+  "words": 14,
+  "faces": 204,
+  "apex": 1,
+  "PITRIPLES": 838437,
+  "P12": 117029120,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_28": {
+  "n": 11,
+  "words": 14,
+  "faces": 268,
+  "apex": 1,
+  "PITRIPLES": 2571301,
+  "P12": 401233152,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_29": {
+  "n": 11,
+  "words": 14,
+  "faces": 268,
+  "apex": 1,
+  "PITRIPLES": 2605861,
+  "P12": 404646144,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_30": {
+  "n": 12,
+  "words": 14,
+  "faces": 332,
+  "apex": 1,
+  "PITRIPLES": 4338725,
+  "P12": 912868608,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_31": {
+  "n": 12,
+  "words": 14,
+  "faces": 332,
+  "apex": 1,
+  "PITRIPLES": 4373285,
+  "P12": 918493440,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_32": {
+  "n": 13,
+  "words": 14,
+  "faces": 396,
+  "apex": 1,
+  "PITRIPLES": 6106149,
+  "P12": 1650734336,
+  "PARTIAL": 4224,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_33": {
+  "n": 10,
+  "words": 14,
+  "faces": 260,
+  "apex": 1,
+  "PITRIPLES": 2483909,
+  "P12": 367186560,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_34": {
+  "n": 11,
+  "words": 14,
+  "faces": 388,
+  "apex": 1,
+  "PITRIPLES": 16885957,
+  "P12": 2347858560,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_35": {
+  "n": 11,
+  "words": 14,
+  "faces": 324,
+  "apex": 1,
+  "PITRIPLES": 4251333,
+  "P12": 859089536,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_36": {
+  "n": 12,
+  "words": 14,
+  "faces": 452,
+  "apex": 1,
+  "PITRIPLES": 18653381,
+  "P12": 3987722880,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_37": {
+  "n": 12,
+  "words": 14,
+  "faces": 388,
+  "apex": 1,
+  "PITRIPLES": 6018757,
+  "P12": 1577222784,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_38": {
+  "n": 13,
+  "words": 14,
+  "faces": 516,
+  "apex": 1,
+  "PITRIPLES": 20420805,
+  "P12": 5853817472,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_39": {
+  "n": 13,
+  "words": 14,
+  "faces": 452,
+  "apex": 1,
+  "PITRIPLES": 7786181,
+  "P12": 2521586304,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "C40_40": {
+  "n": 14,
+  "words": 14,
+  "faces": 580,
+  "apex": 1,
+  "PITRIPLES": 22188229,
+  "P12": 7946142336,
+  "PARTIAL": 5760,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 9,
+  "NSIG_SPR": 36,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.01,
+  "sprocket_tuples": []
+ },
+ "DMAX": {
+  "n": 6,
+  "words": 24,
+  "faces": 28,
+  "apex": 0,
+  "PITRIPLES": 1249,
+  "P12": 18168,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "CTRL_C24": {
+  "n": 6,
+  "words": 10,
+  "faces": 28,
+  "apex": 0,
+  "PITRIPLES": 3787,
+  "P12": 51264,
+  "PARTIAL": 6,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 3,
+  "NSIG_SPR": 6,
+  "SPROCKETS": 2,
+  "PARTIAL_WITHOUT_RHO": 2,
+  "time_s": 0.0,
+  "sprocket_tuples": [
+   {
+    "tuple": [
+     [
+      "5"
+     ],
+     [
+      "6"
+     ],
+     [
+      "3"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "4"
+     ],
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "3"
+     ],
+     [
+      "6"
+     ],
+     [
+      "5"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "2"
+     ],
+     [
+      "4"
+     ]
+    ]
+   }
+  ]
+ },
+ "CTRL_C2": {
+  "n": 6,
+  "words": 10,
+  "faces": 28,
+  "apex": 0,
+  "PITRIPLES": 3787,
+  "P12": 51264,
+  "PARTIAL": 6,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 3,
+  "NSIG_SPR": 6,
+  "SPROCKETS": 2,
+  "PARTIAL_WITHOUT_RHO": 2,
+  "time_s": 0.0,
+  "sprocket_tuples": [
+   {
+    "tuple": [
+     [
+      "5"
+     ],
+     [
+      "6"
+     ],
+     [
+      "4"
+     ],
+     [
+      "3"
+     ]
+    ],
+    "witnesses": [
+     [
+      "1"
+     ],
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "4"
+     ],
+     [
+      "6"
+     ],
+     [
+      "5"
+     ],
+     [
+      "3"
+     ]
+    ],
+    "witnesses": [
+     [
+      "2"
+     ],
+     [
+      "1"
+     ]
+    ]
+   }
+  ]
+ },
+ "CTRL_Cstar": {
+  "n": 5,
+  "words": 12,
+  "faces": 24,
+  "apex": 0,
+  "PITRIPLES": 3093,
+  "P12": 27056,
+  "PARTIAL": 24,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 3,
+  "NSIG_SPR": 6,
+  "SPROCKETS": 8,
+  "PARTIAL_WITHOUT_RHO": 8,
+  "time_s": 0.0,
+  "sprocket_tuples": [
+   {
+    "tuple": [
+     [
+      "4",
+      "5"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "2",
+      "3"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "4"
+     ],
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "4",
+      "5"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "2"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "4"
+     ],
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "5"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "2",
+      "3"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "4"
+     ],
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "5"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "2"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "4"
+     ],
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "2",
+      "3"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "4",
+      "5"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "3"
+     ],
+     [
+      "4"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "2",
+      "3"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "5"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "3"
+     ],
+     [
+      "4"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "2"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "4",
+      "5"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "3"
+     ],
+     [
+      "4"
+     ]
+    ]
+   },
+   {
+    "tuple": [
+     [
+      "2"
+     ],
+     [
+      "3",
+      "4"
+     ],
+     [
+      "5"
+     ],
+     [
+      "1"
+     ]
+    ],
+    "witnesses": [
+     [
+      "3"
+     ],
+     [
+      "4"
+     ]
+    ]
+   }
+  ]
+ },
+ "CTRL_Ex417": {
+  "n": 3,
+  "words": 6,
+  "faces": 7,
+  "apex": 0,
+  "P1TRIPLES": 61,
+  "P12": 156,
+  "PARTIAL": 0,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 0,
+  "NSIG_SPR": 0,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 0,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "CTRL_CTL": {
+  "n": 6,
+  "words": 12,
+  "faces": 24,
+  "apex": 0,
+  "P1TRIPLES": 1119,
+  "P12": 17432,
+  "PARTIAL": 6,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 3,
+  "NSIG_SPR": 6,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 6,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ },
+ "CTRL_C24u1": {
+  "n": 6,
+  "words": 11,
+  "faces": 28,
+  "apex": 0,
+  "P1TRIPLES": 3787,
+  "P12": 51264,
+  "PARTIAL": 6,
+  "P12_APEX": 0,
+  "P12_EMPTYRIM": 0,
+  "NSIG_RHO": 3,
+  "NSIG_SPR": 6,
+  "SPROCKETS": 0,
+  "PARTIAL_WITHOUT_RHO": 2,
+  "time_s": 0.0,
+  "sprocket_tuples": []
+ }
+},
+"controls": {
+ "CTRL_C24": "sprocket (3,6,5,1), [F] Ex 2.19",
+ "CTRL_C2": "sprocket (5,6,4,3), [W] Ex 4.6",
+ "CTRL_Cstar": "sprockets, [W] Ex 2.7",
+ "CTRL_Ex417": "no partial wheel, [W] Ex 4.17",
+ "CTRL_CTL": "wire wheel, no sprocket, [W] Ex 4.7",
+ "CTRL_C24u1": "max-intersection-complete: no sprocket"
+},
+"checks": {
+ "18 codes and 40 codes present": true,
+ "P(i)&P(ii) over the 18 = 2,432,797,440": true,
+ "P(i)&P(ii) over the 40 = 35,620,096,512": true,
+ "partial wheels over the 18 = 0": true,
+ "partial wheels over the 40 = 138,240": true,
+ "the 7-neuron member of the 40 has 1,152 partial wheels": true,
+ "no sprocket in any of the 58": true,
+ "no P(i)&P(ii) tuple of the 58 has rim {apex} or the empty rim": true,
+ "every partial wheel of the 58 has a rho certificate (proof of Theorem 6.1)": true,
+ "D_max has 24 codewords and 28 faces": true,
+ "D_max: 18,168 tuples of faces satisfy P(i) and P(ii)": true,
+ "D_max: no partial wheel (all 18,168 fail P(iii)\u00b0)": true,
+ "D_max: every singleton is the rim of some P(i)&P(ii) tuple": true,
+ "C24: sprocket (3,6,5,1) found": true,
+ "C24: its sprockets are exactly (3,6,5,1), (5,6,3,1)": true,
+ "C24: witnesses (2,4) for (3,6,5,1)": true,
+ "C2: sprocket (5,6,4,3) found": true,
+ "C*: 8 sprocket tuples": true,
+ "C_TL and Example 4.17: no sprocket": true,
+ "C24 u {1} (max-intersection-complete): no sprocket": true
+},
+"reference_comparison": null,
+"wall_time_s": 0.1
+}

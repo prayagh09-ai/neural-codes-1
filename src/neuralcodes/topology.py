@@ -26,7 +26,7 @@ def closure(facets):
 def maximal_faces(faces):
     """Faces not strictly contained in another face."""
     faces = list(faces)
-    return {f for f in faces if not any(f < g for g in faces)}
+    return [f for f in faces if not any(f < g for g in faces)]
 
 
 def link(faces, sigma):

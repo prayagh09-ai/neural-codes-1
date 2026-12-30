@@ -1,0 +1,3133 @@
+{
+  "summary": {
+    "contractible_links": 253,
+    "sprocket": 80,
+    "convex": 115,
+    "convex_needing_report_extensions": 26,
+    "remaining": 58,
+    "remaining_with_B_MIC": 58,
+    "data_codes": 58,
+    "remaining_matched_to_data": 58,
+    "remaining_not_in_data": 0,
+    "data_not_in_remaining": 0,
+    "table_1": {
+      "Lemma Z (18), 7 neurons, 12 codewords": 1,
+      "Lemma Z (18), 8 neurons, 12 codewords": 3,
+      "Lemma Z (18), 9 neurons, 12 codewords": 5,
+      "Lemma Z (18), 10 neurons, 12 codewords": 5,
+      "Lemma Z (18), 11 neurons, 12 codewords": 3,
+      "Lemma Z (18), 12 neurons, 12 codewords": 1,
+      "front obstruction (40), 7 neurons, 14 codewords": 1,
+      "front obstruction (40), 8 neurons, 14 codewords": 3,
+      "front obstruction (40), 9 neurons, 14 codewords": 6,
+      "front obstruction (40), 10 neurons, 14 codewords": 10,
+      "front obstruction (40), 11 neurons, 14 codewords": 10,
+      "front obstruction (40), 12 neurons, 14 codewords": 6,
+      "front obstruction (40), 13 neurons, 14 codewords": 3,
+      "front obstruction (40), 14 neurons, 14 codewords": 1
+    },
+    "seconds": 7.7
+  },
+  "codes": [
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24"],
+      "nerve": "L26",
+      "neurons": 11,
+      "codewords": 12,
+      "code": "{{i,123} {i,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,13,23,123,134} {i,14,24,124,134} {2,i,12,23,24,123,124} {1,i,12,13,14,123,124,134}}",
+      "verdict": "sprocket",
+      "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24", "3"],
+      "nerve": "L26",
+      "neurons": 12,
+      "codewords": 12,
+      "code": "{{i,123} {i,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,14,24,124,134} {3,i,13,23,123,134} {2,i,12,23,24,123,124} {1,i,12,13,14,123,124,134}}",
+      "verdict": "sprocket",
+      "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24", "3", "34"],
+      "nerve": "L26",
+      "neurons": 13,
+      "codewords": 14,
+      "code": "{{i,123} {i,124} {i,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,14,24,34,124,134} {2,i,12,23,24,123,124} {3,i,13,23,34,123,134} {1,i,12,13,14,123,124,134}}",
+      "verdict": "remaining",
+      "B_max_intersection_complete": true,
+      "data_file_code": "front obstruction (40) CODE 38"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24", "3", "34", "4"],
+      "nerve": "L26",
+      "neurons": 14,
+      "codewords": 14,
+      "code": "{{i,123} {i,124} {i,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {2,i,12,23,24,123,124} {3,i,13,23,34,123,134} {4,i,14,24,34,124,134} {1,i,12,13,14,123,124,134}}",
+      "verdict": "remaining",
+      "B_max_intersection_complete": true,
+      "data_file_code": "front obstruction (40) CODE 40"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24", "3", "4"],
+      "nerve": "L26",
+      "neurons": 13,
+      "codewords": 12,
+      "code": "{{i,123} {i,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,14,124,134} {3,i,13,23,123,134} {4,i,14,24,124,134} {2,i,12,23,24,123,124} {1,i,12,13,14,123,124,134}}",
+      "verdict": "sprocket",
+      "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "24", "34"],
+      "nerve": "L26",
+      "neurons": 12,
+      "codewords": 14,
+      "code": "{{i,123} {i,124} {i,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,13,23,34,123,134} {i,14,24,34,124,134} {2,i,12,23,24,123,124} {1,i,12,13,14,123,124,134}}",
+      "verdict": "remaining",
+      "B_max_intersection_complete": true,
+      "data_file_code": "front obstruction (40) CODE 36"
+    },
+    {
+      "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "3", "4"],
+      "nerve": "L26",
+      "neurons": 12,
+      "codewords": 10,
+      "code": "{{i,123} {i,23,123} {i,12,123,124} {i,13,123,134} {i,14,124,134} {4,i,14,124,134} {2,i,12,23,123,124} {3,i,13,23,123,134} {1,i,12,13,14,123,124,134}}",
+      "verdict": "convex",
+      "certificate": [
+        "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124,134})",
+        "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+        "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+        "      [Wheels Prop 6.3] delete redundant neuron {14}, Tk({14}) = Tk({i,124,134})",
+        "        [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+        "          [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,23,123,134})",
+        "            [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+        "              [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+"              [CGIK Thm 1.2] {4} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+ "code": "{{i,123} {i,134} {i,23,123} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,14,34,124,134} {2,i,12,23,123,124} {i,13,23,34,123,134} {1,i,12,13,14,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {13}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "34", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,23,123} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {2,i,12,23,123,124} {4,i,14,34,124,134} {i,13,23,34,123,134} {1,i,12,13,14,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {13}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "14", "2", "23", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 10,
+  "code": "{{i,123} {i,23,123} {i,12,123,124} {i,13,123,134} {i,14,124,134} {4,i,14,124,134} {i,13,23,123,134} {2,i,12,23,123,124} {1,i,12,13,14,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron {14}, Tk({14}) = Tk({i,124,134})",
+    "        [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "          [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "            [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+"            [CGIK Thm 1.2] {4} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "14", "2", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 8,
+  "code": "{{i,12,123,124} {i,13,123,134} {i,14,124,134} {2,i,12,123,124} {3,i,13,123,134} {4,i,14,124,134} {1,i,12,13,14,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron {14}, Tk({14}) = Tk({i,124,134})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,124,134} {3,i,123,134} {4,i,124,134} {i,123,124,134}} is contained in the code",
+    "            [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+"              [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+"          [CGIK Thm 1.2] {2} is max-intersection-complete"
+]
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "14", "2", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+ "code": "{{i,134} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {2,i,12,123,124} {i,13,34,123,134} {i,14,34,124,134} {1,i,12,13,14,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron {14}, Tk({14}) = Tk({i,124,134})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "14", "23", "24"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+ "code": "{{i,123} {i,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,13,23,123,134} {i,14,24,124,134} {i,12,23,24,123,124} {1,i,12,13,14,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "14", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+ "code": "{{i,123} {i,124} {i,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,12,23,24,123,124} {i,13,23,34,123,134} {i,14,24,34,124,134} {1,i,12,13,14,123,124,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 34"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+ "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,24,124,134} {i,13,23,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "3"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+ "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,24,124,134} {3,i,13,23,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "3", "34"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 14,
+ "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,24,34,124,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124} {3,i,13,23,34,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 26"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 13,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {4,i,24,34,124,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124} {3,i,13,23,34,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 32"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {4,i,24,124,134} {3,i,13,23,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,24,34,124,134} {i,13,23,34,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 24"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {4,i,24,34,124,134} {i,13,23,34,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 30"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "24", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {4,i,24,124,134} {i,13,23,123,134} {1,i,12,13,123,124,134} {2,i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 10,
+  "code": "{{i,123} {i,124,134} {i,23,123} {4,i,124,134} {i,12,123,124} {i,13,123,134} {2,i,12,23,123,124} {3,i,13,23,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+   "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "        [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,23,123,134})",
+   "          [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "            [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+"            [CGIK Thm 1.2] {4} is max-intersection-complete"
+]
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {i,13,123,134} {i,34,124,134} {2,i,12,23,123,124} {i,13,23,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {13}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "134", "2", "23", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {i,13,123,134} {4,i,34,124,134} {2,i,12,23,123,124} {i,13,23,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {13}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "23", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,124,134} {i,23,123} {4,i,124,134} {i,12,123,124} {i,13,123,134} {i,13,23,123,134} {2,i,12,23,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "3"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,124} {i,124,134} {i,24,124} {i,12,123,124} {i,13,123,134} {i,24,124,134} {3,i,13,123,134} {2,i,12,24,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,24,123,124})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,123,134}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,124} {i,123,124} {i,123,134} {i,124,134} {i,24,124} {i,123,124,134} {i,24,123,124} {i,24,124,134}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {3} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "3", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,24,34,124,134} {2,i,12,24,123,124} {3,i,13,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {2,i,12,24,123,124} {3,i,13,34,123,134} {4,i,24,34,124,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 10,
+  "code": "{{i,124} {i,124,134} {i,24,124} {i,12,123,124} {i,13,123,134} {3,i,13,123,134} {4,i,24,124,134} {2,i,12,24,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,24,123,124})",
+    "        [Wheels Prop 6.3] delete redundant neuron 4, Tk(4) = Tk({i,24,124,134})",
+    "          [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,123,134}: ambient code top-dimensionally convex, embedded code convex",
+    "            [Wheels Lemma 6.9] {{i,124} {i,123,124} {i,123,134} {i,124,134} {i,24,124} {i,123,124,134} {i,24,123,124} {i,24,124,134}} is max-intersection-complete",
+"            [CGIK Thm 1.2] {3} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,13,34,123,134} {i,24,34,124,134} {2,i,12,24,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,13,34,123,134} {2,i,12,24,123,124} {4,i,24,34,124,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 8,
+  "code": "{{i,124,134} {4,i,124,134} {i,12,123,124} {i,13,123,134} {2,i,12,123,124} {3,i,13,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,124,134} {3,i,123,134} {4,i,124,134} {i,123,124,134}} is contained in the code",
+    "          [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "            [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+"        [CGIK Thm 1.2] {2} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,134} {i,124,134} {i,34,134} {i,12,123,124} {i,13,123,134} {i,34,124,134} {2,i,12,123,124} {i,13,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+          "      [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "2", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,134} {i,124,134} {i,34,134} {i,12,123,124} {i,13,123,134} {2,i,12,123,124} {4,i,34,124,134} {i,13,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+          "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+          "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+          "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+          "      [Wheels Prop 6.3] delete redundant neuron 4, Tk(4) = Tk({i,34,124,134})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "23", "24"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,24,124,134} {i,13,23,123,134} {i,12,23,24,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,24,34,124,134} {i,12,23,24,123,124} {i,13,23,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 22"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "23", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {4,i,24,34,124,134} {i,12,23,24,123,124} {i,13,23,34,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 28"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "23", "24", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {4,i,24,124,134} {i,13,23,123,134} {i,12,23,24,123,124} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "23", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,124,134} {i,23,123} {4,i,124,134} {i,12,123,124} {i,13,123,134} {i,12,23,123,124} {i,13,23,123,134} {1,i,12,13,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {13}, Tk({13}) = Tk({i,123,134})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,12,24,123,124} {i,13,34,123,134} {i,24,34,124,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "134", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,12,24,123,124} {i,13,34,123,134} {4,i,24,34,124,134} {1,i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "23", "24"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,23,123} {i,14,24,124} {1,i,12,13,14,123,124} {2,i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 12"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "23", "24", "3"],
+  "nerve": "missing edge",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {i,14,24,124} {3,i,13,23,123} {1,i,12,13,14,123,124} {2,i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 16"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "14", "2", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 12,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {3,i,13,23,123} {4,i,14,24,124} {1,i,12,13,14,123,124} {2,i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 18"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 11,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,14,124} {i,23,123} {4,i,14,124} {i,12,123,124} {3,i,13,23,123} {2,i,12,23,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "      [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,14,124} {i,23,123} {i,13,23,123} {i,23,123,124} {i,13,14,123,124}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,14,124} {i,23,123} {4,i,14,124} {i,12,123,124} {i,13,23,123} {2,i,12,23,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,14,124} {i,23,123} {i,13,23,123} {i,23,123,124} {i,13,14,123,124}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,13,123,234} {i,14,124,234} {2,i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234", "3"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,14,124,234} {3,i,13,123,234} {2,i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,14,34,124,234} {2,i,12,123,124,234} {3,i,13,34,123,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 16"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {2,i,12,123,124,234} {3,i,13,34,123,234} {4,i,14,34,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 20"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {3,i,13,123,234} {4,i,14,124,234} {2,i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "234", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,13,34,123,234} {i,14,34,124,234} {2,i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 12"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 8,
+  "code": "{{i,13,123} {i,14,124} {3,i,13,123} {4,i,14,124} {i,12,123,124} {2,i,12,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+   "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,13,123} {i,14,124} {3,i,13,123} {4,i,14,124} {i,13,14,123,124}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,13}); U_{123} := U_{i,13} keeps every atom",
+    "          [redundant neuron, top-dim (report Sec 3.4)] delete {124}, Tk({124}) = Tk({i,14}); U_{124} := U_{i,14} keeps every atom",
+    "            [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,13} {i,14} {3,i,13} {4,i,14} {i,13,14}}",
+"      [CGIK Thm 1.2] {2} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,14,124,234} {i,23,123,234} {i,13,23,123,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,12,123,124} {i,23,123,234} {i,24,124,234} {i,13,23,123,234} {i,14,24,124,234} {1,i,12,13,14,123,124} {i,12,23,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24", "3"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,12,123,124} {i,23,123,234} {i,24,124,234} {i,14,24,124,234} {3,i,13,23,123,234} {1,i,12,13,14,123,124} {i,12,23,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24", "3", "34"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {i,14,24,34,124,234} {1,i,12,13,14,123,124} {3,i,13,23,34,123,234} {i,12,23,24,123,124,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 37"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 13,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {1,i,12,13,14,123,124} {3,i,13,23,34,123,234} {4,i,14,24,34,124,234} {i,12,23,24,123,124,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 39"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,12,123,124} {i,23,123,234} {i,24,124,234} {3,i,13,23,123,234} {4,i,14,24,124,234} {1,i,12,13,14,123,124} {i,12,23,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {i,13,23,34,123,234} {i,14,24,34,124,234} {1,i,12,13,14,123,124} {i,12,23,24,123,124,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 35"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "3"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,14,124,234} {i,23,123,234} {3,i,13,23,123,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {i,14,34,124,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124} {3,i,13,23,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 25"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 12,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {4,i,14,34,124,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124} {3,i,13,23,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 31"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,23,123,234} {4,i,14,124,234} {3,i,13,23,123,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {i,14,34,124,234} {i,12,23,123,124,234} {i,13,23,34,123,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 23"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,23,123,234} {4,i,14,34,124,234} {i,12,23,123,124,234} {i,13,23,34,123,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 29"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "234", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,23,123,234} {4,i,14,124,234} {i,13,23,123,234} {i,12,23,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "24"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,23,123} {i,14,24,124} {i,12,23,24,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 08"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "24", "3"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {i,14,24,124} {3,i,13,23,123} {i,12,23,24,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 13"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {3,i,13,23,123} {4,i,14,24,124} {i,12,23,24,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 17"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,14,124} {i,23,123} {4,i,14,124} {i,12,123,124} {3,i,13,23,123} {i,12,23,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,14,124} {i,23,123} {i,13,23,123} {i,23,123,124} {i,13,14,123,124}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,14,124} {i,23,123} {4,i,14,124} {i,12,123,124} {i,13,23,123} {i,12,23,123,124} {1,i,12,13,14,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,14,124} {i,23,123} {i,13,23,123} {i,23,123,124} {i,13,14,123,124}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "234"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,13,123,234} {i,14,124,234} {i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "234", "3"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,14,124,234} {3,i,13,123,234} {i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,12,123,124,234} {i,14,34,124,234} {3,i,13,34,123,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 15"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,12,123,124,234} {3,i,13,34,123,234} {4,i,14,34,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 19"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "14", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+ "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {3,i,13,123,234} {4,i,14,124,234} {i,12,123,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "14", "234", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,12,123,124,234} {i,13,34,123,234} {i,14,34,124,234} {1,i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 11"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,124} {4,i,124} {i,13,123} {i,23,123} {i,12,123,124} {3,i,13,23,123} {1,i,12,13,123,124} {2,i,12,23,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "      [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,124} {i,123,124} {i,13,123} {i,23,123} {i,13,123,124} {i,13,23,123} {i,23,123,124}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,124} {4,i,124} {i,13,123} {i,23,123} {i,12,123,124} {i,13,23,123} {1,i,12,13,123,124} {2,i,12,23,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,23,123,124})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,124} {i,123,124} {i,13,123} {i,23,123} {i,13,123,124} {i,13,23,123} {i,23,123,124}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,34,124,234} {1,i,12,13,123,124} {2,i,12,123,124,234} {3,i,13,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {4,i,34,124,234} {1,i,12,13,123,124} {2,i,12,123,124,234} {3,i,13,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+"types": ["1", "12", "123", "124", "13", "2", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {3,i,13,123,234} {1,i,12,13,123,124} {2,i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,123,124,234})",
+    "      [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "234", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,34,124,234} {i,13,34,123,234} {1,i,12,13,123,124} {2,i,12,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "234", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {4,i,34,124,234} {i,13,34,123,234} {1,i,12,13,123,124} {2,i,12,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "234", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {i,13,123,234} {1,i,12,13,123,124} {2,i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,123,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 8,
+  "code": "{{i,13,123} {i,24,124} {3,i,13,123} {4,i,24,124} {i,12,123,124} {1,i,12,13,123,124} {2,i,12,24,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,24,123,124})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,13,123}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,124} {i,24,124} {4,i,24,124} {i,13,123,124} {i,24,123,124}} is contained in the code",
+    "          [redundant neuron, top-dim (report Sec 3.4)] delete {124}, Tk({124}) = Tk(i); U_{124} := U_i keeps every atom",
+    "            [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,24} {4,i,24} {i,13,123} {i,24,123}}",
+"        [CGIK Thm 1.2] {3} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,124} {4,i,124} {i,13,123} {3,i,13,123} {i,12,123,124} {2,i,12,123,124} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,124} {4,i,124} {i,13,123} {3,i,13,123} {i,13,123,124}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,13}); U_{123} := U_{i,13} keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,124} {i,13} {3,i,13} {4,i,124} {i,13,124}}",
+    "      [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,12,123,124} {i,23,123,234} {i,24,124,234} {4,i,24,124,234} {1,i,12,13,123,124} {3,i,13,23,123,234} {i,12,23,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "      [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "        [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "          [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "            [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+"            [CGIK Thm 1.2] {4} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,13,123} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {i,24,34,124,234} {1,i,12,13,123,124} {i,13,23,34,123,234} {i,12,23,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {23}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,13,123} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {1,i,12,13,123,124} {4,i,24,34,124,234} {i,13,23,34,123,234} {i,12,23,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {23}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "24", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,12,123,124} {i,23,123,234} {i,24,124,234} {4,i,24,124,234} {i,13,23,123,234} {1,i,12,13,123,124} {i,12,23,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "      [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {i,23,123,234} {1,i,12,13,123,124} {3,i,13,23,123,234} {i,12,23,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "      [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,23,123,234} {i,34,124,234} {1,i,12,13,123,124} {i,12,23,123,124,234} {i,13,23,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {23}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,23,123,234} {4,i,34,124,234} {1,i,12,13,123,124} {i,12,23,123,124,234} {i,13,23,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {23}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "234", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {i,23,123,234} {i,13,23,123,234} {1,i,12,13,123,124} {i,12,23,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,23,123} {i,24,124} {4,i,24,124} {i,12,123,124} {3,i,13,23,123} {1,i,12,13,123,124} {i,12,23,24,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+  "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+  "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,23,123} {i,24,124} {i,13,123,124} {i,13,23,123} {i,23,24,123,124}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "24", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,13,123} {i,23,123} {i,24,124} {4,i,24,124} {i,12,123,124} {i,13,23,123} {1,i,12,13,123,124} {i,12,23,24,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,13,123} {i,23,123} {i,24,124} {i,13,123,124} {i,13,23,123} {i,23,24,123,124}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,124} {4,i,124} {i,13,123} {i,23,123} {i,12,123,124} {3,i,13,23,123} {i,12,23,123,124} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,124} {i,123,124} {i,13,123} {i,23,123} {i,13,123,124} {i,13,23,123} {i,23,123,124}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,124} {4,i,124} {i,13,123} {i,23,123} {i,12,123,124} {i,13,23,123} {i,12,23,123,124} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,124} {i,123,124} {i,13,123} {i,23,123} {i,13,123,124} {i,13,23,123} {i,23,123,124}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "24", "3", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,13,123} {i,34,234} {i,12,123,124} {i,24,124,234} {i,24,34,124,234} {1,i,12,13,123,124} {3,i,13,34,123,234} {i,12,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+ "types": ["1", "12", "123", "124", "13", "234", "24", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 12,
+ "code": "{{i,123} {i,234} {i,123,234} {i,13,123} {i,34,234} {i,12,123,124} {i,24,124,234} {1,i,12,13,123,124} {3,i,13,34,123,234} {4,i,24,34,124,234} {i,12,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,13,123} {i,12,123,124} {i,24,124,234} {3,i,13,123,234} {4,i,24,124,234} {1,i,12,13,123,124} {i,12,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+  "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "      [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,13,123} {i,34,234} {i,12,123,124} {i,24,124,234} {i,13,34,123,234} {i,24,34,124,234} {1,i,12,13,123,124} {i,12,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "24", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,13,123} {i,34,234} {i,12,123,124} {i,24,124,234} {i,13,34,123,234} {1,i,12,13,123,124} {4,i,24,34,124,234} {i,12,24,123,124,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "24", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,13,123} {i,12,123,124} {i,13,123,234} {i,24,124,234} {4,i,24,124,234} {1,i,12,13,123,124} {i,12,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,34,124,234} {i,12,123,124,234} {1,i,12,13,123,124} {3,i,13,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {4,i,34,124,234} {i,12,123,124,234} {1,i,12,13,123,124} {3,i,13,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {3,i,13,123,234} {i,12,123,124,234} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,34,124,234} {i,12,123,124,234} {i,13,34,123,234} {1,i,12,13,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "34", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {4,i,34,124,234} {i,12,123,124,234} {i,13,34,123,234} {1,i,12,13,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "124", "13", "234", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,234} {i,124,234} {i,13,123} {4,i,124,234} {i,12,123,124} {i,13,123,234} {i,12,123,124,234} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,234} {i,124,234} {i,13,123} {i,123,124,234} {i,13,123,124} {i,13,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "13", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,13,123} {i,24,124} {3,i,13,123} {4,i,24,124} {i,12,123,124} {i,12,24,123,124} {1,i,12,13,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,13,123}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,124} {i,24,124} {4,i,24,124} {i,13,123,124} {i,24,123,124}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {124}, Tk({124}) = Tk(i); U_{124} := U_i keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,24} {4,i,24} {i,13,123} {i,24,123}}",
+    "      [CGIK Thm 1.2] {3} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "2", "3", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,134} {i,123,134} {i,124,134} {i,34,134} {i,12,123,124} {i,34,124,134} {2,i,12,123,124} {3,i,34,123,134} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,134})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "2", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,134} {i,123,134} {i,124,134} {i,34,134} {i,12,123,124} {2,i,12,123,124} {3,i,34,123,134} {4,i,34,124,134} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,134})",
+    "      [Wheels Prop 6.3] delete redundant neuron 4, Tk(4) = Tk({i,34,124,134})",
+    "        [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "          [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "          [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "2", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,123,134} {i,124,134} {3,i,123,134} {4,i,124,134} {i,12,123,124} {2,i,12,123,124} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,124,134} {3,i,123,134} {4,i,124,134} {i,123,124,134}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "      [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "2", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,134} {i,123,134} {i,124,134} {i,34,134} {i,12,123,124} {i,34,123,134} {i,34,124,134} {2,i,12,123,124} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,23,123,134} {i,24,124,134} {1,i,12,123,124,134} {i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24", "3"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,24,124,134} {3,i,23,123,134} {1,i,12,123,124,134} {i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24", "3", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,24,34,124,134} {1,i,12,123,124,134} {3,i,23,34,123,134} {i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 14"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {1,i,12,123,124,134} {3,i,23,34,123,134} {4,i,24,34,124,134} {i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 18"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {3,i,23,123,134} {4,i,24,124,134} {1,i,12,123,124,134} {i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,23,34,123,134} {i,24,34,124,134} {1,i,12,123,124,134} {i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 10"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "3", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {i,34,124,134} {i,12,23,123,124} {1,i,12,123,124,134} {3,i,23,34,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {123,134}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {4,i,34,124,134} {i,12,23,123,124} {1,i,12,123,124,134} {3,i,23,34,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {123,134}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,134} {i,124,134} {i,23,123} {4,i,124,134} {i,12,123,124} {3,i,23,123,134} {i,12,23,123,124} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,23,123,134})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {i,34,124,134} {i,12,23,123,124} {i,23,34,123,134} {1,i,12,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {123,134}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "34", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,123,134} {i,124,134} {i,23,123} {i,34,134} {i,12,123,124} {4,i,34,124,134} {i,12,23,123,124} {i,23,34,123,134} {1,i,12,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {123,134}, {34}, {124}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "124", "134", "23", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,123,134} {i,124,134} {i,23,123} {4,i,124,134} {i,12,123,124} {i,23,123,134} {i,12,23,123,124} {1,i,12,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,124,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,124,134}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,123,124,134} {i,23,123,124} {i,23,123,134}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,123} {i,124} {3,i,123} {4,i,124} {i,12,123,124} {1,i,12,123,124} {2,i,12,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,124} {3,i,123} {4,i,124} {2,i,123,124}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete 2, Tk(2) = Tk({i,123,124}); U_2 := U_{i,123,124} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 8,
+  "code": "{{i,12,123,124} {i,23,123,234} {i,24,124,234} {1,i,12,123,124} {3,i,23,123,234} {4,i,24,124,234} {i,12,23,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,124,234} {3,i,123,234} {4,i,124,234} {i,123,124,234}} is contained in the code",
+    "          [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "            [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+"        [CGIK Thm 1.2] {1} is max-intersection-complete"
+]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,234} {i,34,234} {i,12,123,124} {i,23,123,234} {i,24,124,234} {1,i,12,123,124} {i,23,34,123,234} {i,24,34,124,234} {i,12,23,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,124,234} {4,i,124,234} {i,12,123,124} {i,23,123,234} {1,i,12,123,124} {3,i,23,123,234} {i,12,23,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,124,234} {3,i,123,234} {4,i,124,234} {i,123,124,234}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "      [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "234", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,234} {i,124,234} {i,34,234} {i,12,123,124} {i,23,123,234} {i,34,124,234} {1,i,12,123,124} {i,23,34,123,234} {i,12,23,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "234", "34", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,234} {i,124,234} {i,34,234} {i,12,123,124} {i,23,123,234} {1,i,12,123,124} {4,i,34,124,234} {i,23,34,123,234} {i,12,23,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron 4, Tk(4) = Tk({i,34,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,23,123} {i,24,124} {3,i,23,123} {4,i,24,124} {i,12,123,124} {1,i,12,123,124} {i,12,23,24,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,23,123} {i,24,124} {3,i,23,123} {4,i,24,124} {i,23,24,123,124}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,23}); U_{123} := U_{i,23} keeps every atom",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {124}, Tk({124}) = Tk({i,24}); U_{124} := U_{i,24} keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,23} {i,24} {3,i,23} {4,i,24} {i,23,24}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+"types": ["1", "12", "123", "124", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,124} {4,i,124} {i,23,123} {3,i,23,123} {i,12,123,124} {1,i,12,123,124} {i,12,23,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,124} {4,i,124} {i,23,123} {3,i,23,123} {i,23,123,124}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,23}); U_{123} := U_{i,23} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,124} {i,23} {3,i,23} {4,i,124} {i,23,124}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "234", "3", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,234} {i,124,234} {i,34,234} {i,12,123,124} {i,34,124,234} {1,i,12,123,124} {3,i,34,123,234} {i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "234", "3", "34", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,234} {i,124,234} {i,34,234} {i,12,123,124} {1,i,12,123,124} {3,i,34,123,234} {4,i,34,124,234} {i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron 4, Tk(4) = Tk({i,34,124,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,123,234} {i,124,234} {3,i,123,234} {4,i,124,234} {i,12,123,124} {1,i,12,123,124} {i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,124,234} {3,i,123,234} {4,i,124,234} {i,123,124,234}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "124", "234", "34"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,234} {i,124,234} {i,34,234} {i,12,123,124} {i,34,123,234} {i,34,124,234} {1,i,12,123,124} {i,12,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {12}, Tk({12}) = Tk({i,123,124})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "14", "2", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,14} {4,i,14} {i,12,123} {i,13,123} {i,23,123} {2,i,12,23,123} {3,i,13,23,123} {1,i,12,13,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,23,123})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,23,123})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,14} {i,12,123} {i,13,123} {i,23,123} {i,12,23,123} {i,13,23,123} {i,12,13,14,123}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "14", "2", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,14} {4,i,14} {i,12,123} {i,13,123} {i,23,123} {i,13,23,123} {2,i,12,23,123} {1,i,12,13,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,23,123})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,14} {i,12,123} {i,13,123} {i,23,123} {i,12,23,123} {i,13,23,123} {i,12,13,14,123}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "14", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,14} {4,i,14} {i,12,123} {i,13,123} {2,i,12,123} {3,i,13,123} {1,i,12,13,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,14} {4,i,14} {i,13,123} {3,i,13,123} {i,12,13,14,123}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,13,14,123}); U_{12} := U_{i,13,14,123} keeps every atom",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,13}); U_{123} := U_{i,13} keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,13} {i,14} {3,i,13} {4,i,14} {i,13,14}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "14", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,14} {4,i,14} {i,12,123} {i,13,123} {i,23,123} {i,12,23,123} {i,13,23,123} {1,i,12,13,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,14}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,14} {i,12,123} {i,13,123} {i,23,123} {i,12,23,123} {i,13,23,123} {i,12,13,14,123}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "23", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,34} {4,i,34} {i,12,123} {i,13,123} {i,23,123} {1,i,12,13,123} {2,i,12,23,123} {i,13,23,34,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,23,123})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,34}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,34} {i,12,123} {i,13,123} {i,23,123} {i,12,13,123} {i,12,23,123} {i,13,23,34,123}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "3", "34"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {i,24,34,234} {1,i,12,13,123} {2,i,12,24,123,234} {3,i,13,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 10"
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "3", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 11,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {1,i,12,13,123} {4,i,24,34,234} {2,i,12,24,123,234} {3,i,13,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 15"
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {4,i,24,234} {1,i,12,13,123} {3,i,13,123,234} {2,i,12,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,24,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,12,13,123} {i,13,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {i,24,34,234} {1,i,12,13,123} {i,13,34,123,234} {2,i,12,24,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 05"
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {1,i,12,13,123} {4,i,24,34,234} {i,13,34,123,234} {2,i,12,24,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 11"
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "24", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {4,i,24,234} {i,13,123,234} {1,i,12,13,123} {2,i,12,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,24,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,12,13,123} {i,13,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {4,i,234} {i,12,123} {i,123,234} {i,13,123} {1,i,12,13,123} {2,i,12,123,234} {3,i,13,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,13,123,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,12,123,234} {i,12,13,123} {i,13,123,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,234} {i,13,123} {i,34,234} {4,i,34,234} {1,i,12,13,123} {2,i,12,123,234} {i,13,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,34,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,234} {i,13,123} {i,34,234} {i,12,123,234} {i,12,13,123} {i,13,34,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "234", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {4,i,234} {i,12,123} {i,123,234} {i,13,123} {i,13,123,234} {1,i,12,13,123} {2,i,12,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,12,123,234} {i,12,13,123} {i,13,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,24} {4,i,24} {i,12,123} {i,13,123} {3,i,13,123} {1,i,12,13,123} {2,i,12,24,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,24,123})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,13,123}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,24} {4,i,24} {i,12,123} {i,12,13,123} {i,12,24,123}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,123}); U_{12} := U_{i,123} keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,24} {4,i,24} {i,13,123} {i,24,123}}",
+    "      [CGIK Thm 1.2] {3} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "2", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,34} {4,i,34} {i,12,123} {i,13,123} {2,i,12,123} {i,13,34,123} {1,i,12,13,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,34} {4,i,34} {i,13,123} {i,12,13,123} {i,13,34,123}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,13}); U_{123} := U_{i,13} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,13} {i,34} {4,i,34} {i,12,13} {i,13,34}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "23", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,13,123} {i,24,234} {i,34,234} {i,23,123,234} {i,24,34,234} {1,i,12,13,123} {i,12,23,24,123,234} {i,13,23,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 09"
+},
+{
+  "types": ["1", "12", "123", "13", "23", "234", "24", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,13,123} {i,24,234} {i,34,234} {i,23,123,234} {1,i,12,13,123} {4,i,24,34,234} {i,12,23,24,123,234} {i,13,23,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 14"
+},
+{
+  "types": ["1", "12", "123", "13", "23", "234", "24", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,13,123} {i,24,234} {4,i,24,234} {i,23,123,234} {1,i,12,13,123} {i,13,23,123,234} {i,12,23,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,12,13,123} {i,13,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "23", "234", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {4,i,234} {i,12,123} {i,13,123} {i,23,123,234} {1,i,12,13,123} {i,12,23,123,234} {i,13,23,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,12,123,234} {i,12,13,123} {i,13,123,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "23", "24", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,24} {4,i,24} {i,12,123} {i,13,123} {i,23,123} {i,13,23,123} {1,i,12,13,123} {i,12,23,24,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,24} {i,12,123} {i,13,123} {i,23,123} {i,12,13,123} {i,13,23,123} {i,12,23,24,123}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {i,24,34,234} {1,i,12,13,123} {i,12,24,123,234} {i,13,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 02"
+},
+{
+  "types": ["1", "12", "123", "13", "234", "24", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {1,i,12,13,123} {4,i,24,34,234} {i,12,24,123,234} {i,13,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 07"
+},
+{
+  "types": ["1", "12", "123", "13", "234", "24", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {4,i,24,234} {i,13,123,234} {1,i,12,13,123} {i,12,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,24,234}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,12,13,123} {i,13,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "13", "234", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {4,i,234} {i,12,123} {i,123,234} {i,13,123} {i,12,123,234} {i,13,123,234} {1,i,12,13,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,234}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,12,123,234} {i,12,13,123} {i,13,123,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,123,134,234} {i,14,134,234} {2,i,12,123,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "24"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {i,123,134,234} {i,14,24,134,234} {1,i,12,14,123,134} {2,i,12,24,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 5"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "24", "3"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {3,i,123,134,234} {i,14,24,134,234} {1,i,12,14,123,134} {2,i,12,24,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 6"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 11,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {3,i,123,134,234} {1,i,12,14,123,134} {2,i,12,24,123,234} {4,i,14,24,134,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 8"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,14,134} {i,24,234} {i,34,134,234} {i,34,123,134,234} {1,i,12,14,123,134} {2,i,12,24,123,234} {i,14,24,34,134,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 17"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "24", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {i,123,134,234} {1,i,12,14,123,134} {2,i,12,24,123,234} {4,i,14,24,134,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 7"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "3"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,14,134,234} {2,i,12,123,234} {3,i,123,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {2,i,12,123,234} {3,i,123,134,234} {4,i,14,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,14,134} {i,34,134,234} {2,i,12,123,234} {i,14,34,134,234} {i,34,123,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "234", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,123,134,234} {2,i,12,123,234} {4,i,14,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "3", "34"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,134} {i,12,123} {i,123,134} {i,14,134} {i,34,134} {2,i,12,123} {i,14,34,134} {3,i,34,123,134} {1,i,12,14,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,14,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,134})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,134} {i,12,123} {i,123,134} {i,14,134} {i,34,134} {i,14,34,134} {i,34,123,134} {i,12,14,123,134}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,123,134} {i,14,134} {2,i,12,123} {3,i,123,134} {4,i,14,134} {1,i,12,14,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,14,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,14,134} {3,i,123,134} {4,i,14,134} {i,12,14,123,134}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,14,123,134}); U_{12} := U_{i,14,123,134} keeps every atom",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,14} {3,i,123} {4,i,14} {i,14,123}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "14", "2", "34"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,134} {i,12,123} {i,123,134} {i,14,134} {i,34,134} {2,i,12,123} {i,14,34,134} {i,34,123,134} {1,i,12,14,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,14,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,134} {i,12,123} {i,123,134} {i,14,134} {i,34,134} {i,14,34,134} {i,34,123,134} {i,12,14,123,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "234"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,134,234} {i,14,134} {i,14,134,234} {i,23,123,234} {i,12,23,123,234} {i,23,123,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "234", "24"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,134,234} {i,14,134} {i,24,234} {i,23,123,234} {i,14,24,134,234} {i,23,123,134,234} {1,i,12,14,123,134} {i,12,23,24,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 13"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,14,134} {i,24,234} {i,23,123,234} {i,34,134,234} {1,i,12,14,123,134} {i,12,23,24,123,234} {i,14,24,34,134,234} {i,23,34,123,134,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 27"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "234", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,14,134} {i,23,123,234} {i,34,134,234} {i,12,23,123,234} {i,14,34,134,234} {1,i,12,14,123,134} {i,23,34,123,134,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "3", "34"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,14,134} {i,23,123} {i,34,134} {i,12,23,123} {i,14,34,134} {1,i,12,14,123,134} {3,i,23,34,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 06"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "23", "34"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,14,134} {i,23,123} {i,34,134} {i,12,23,123} {i,14,34,134} {i,23,34,123,134} {1,i,12,14,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 03"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "234"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,12,123,234} {i,123,134,234} {i,14,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "234", "24"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {i,123,134,234} {i,12,24,123,234} {i,14,24,134,234} {1,i,12,14,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 3"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "234", "24", "3"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {3,i,123,134,234} {i,12,24,123,234} {i,14,24,134,234} {1,i,12,14,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 4"
+},
+{
+  "types": ["1", "12", "123", "134", "14", "234", "3"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,12,123,234} {i,14,134,234} {3,i,123,134,234} {1,i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["1", "12", "123", "134", "2", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {4,i,134,234} {1,i,12,123,134} {2,i,12,123,234} {3,i,123,134,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,123,234})",
+    "    [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,123,134,234})",
+    "      [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134,234}: ambient code top-dimensionally convex, embedded code convex",
+    "        [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,12,123,134} {i,12,123,234} {i,123,134,234}} is max-intersection-complete",
+    "        [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "2", "234", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {4,i,134,234} {i,123,134,234} {1,i,12,123,134} {2,i,12,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,12,123,134} {i,12,123,234} {i,123,134,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "2", "3", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 9,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,123,134} {i,34,134} {2,i,12,123} {4,i,34,134} {1,i,12,123,134} {3,i,34,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123,134})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,34,134} {4,i,34,134} {i,12,123,134} {i,34,123,134}} is contained in the code",
+    "        [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "          [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {4,i,34} {i,12,123} {i,34,123}}",
+    "      [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,134} {4,i,134} {i,12,123} {i,123,134} {2,i,12,123} {3,i,123,134} {1,i,12,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,134} {4,i,134} {i,12,123} {i,123,134} {3,i,123,134} {i,12,123,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "2", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,123,134} {i,34,134} {2,i,12,123} {4,i,34,134} {i,34,123,134} {1,i,12,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,34,134} {4,i,34,134} {i,12,123,134} {i,34,123,134}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {4,i,34} {i,12,123} {i,34,123}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "23", "234", "24"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,134,234} {i,24,234} {i,23,123,234} {i,24,134,234} {1,i,12,123,134} {i,23,123,134,234} {i,12,23,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {23}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,24,234} {i,23,123,234} {i,34,134,234} {1,i,12,123,134} {i,24,34,134,234} {i,12,23,24,123,234} {i,23,34,123,134,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {23}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "23", "234", "24", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,134,234} {i,24,234} {i,23,123,234} {1,i,12,123,134} {4,i,24,134,234} {i,23,123,134,234} {i,12,23,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {23}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "23", "234", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,134,234} {4,i,134,234} {i,23,123,234} {1,i,12,123,134} {i,12,23,123,234} {i,23,123,134,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,12,123,134} {i,12,123,234} {i,123,134,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,134} {4,i,134} {i,12,123} {i,123,134} {i,23,123} {i,12,23,123} {1,i,12,123,134} {3,i,23,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,23,123,134})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,134} {i,12,123} {i,123,134} {i,23,123} {i,12,123,134} {i,12,23,123} {i,23,123,134}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "23", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,23,123} {i,34,134} {4,i,34,134} {i,12,23,123} {1,i,12,123,134} {i,23,34,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,34,134}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,23,123} {i,34,134} {i,12,123,134} {i,12,23,123} {i,23,34,123,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "23", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,123} {i,134} {4,i,134} {i,12,123} {i,123,134} {i,23,123} {i,12,23,123} {i,23,123,134} {1,i,12,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,134} {i,12,123} {i,123,134} {i,23,123} {i,12,123,134} {i,12,23,123} {i,23,123,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "234", "24"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,24,234} {i,123,134,234} {i,24,134,234} {1,i,12,123,134} {i,12,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,234}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "234", "24", "3"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,24,234} {i,24,134,234} {1,i,12,123,134} {3,i,123,134,234} {i,12,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,234}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "234", "24", "3", "4"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,24,234} {1,i,12,123,134} {3,i,123,134,234} {4,i,24,134,234} {i,12,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,234}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,24,234} {i,34,134,234} {1,i,12,123,134} {i,12,24,123,234} {i,24,34,134,234} {i,34,123,134,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,234}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "234", "24", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,24,234} {i,123,134,234} {1,i,12,123,134} {4,i,24,134,234} {i,12,24,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,234}, {24}, {134}; witnesses {123}, {234})"
+},
+{
+  "types": ["1", "12", "123", "134", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {4,i,134,234} {i,12,123,234} {1,i,12,123,134} {3,i,123,134,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,123,134,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134,234}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,12,123,134} {i,12,123,234} {i,123,134,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "134", "234", "4"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {4,i,134,234} {i,12,123,234} {i,123,134,234} {1,i,12,123,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,123,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 4, psi = {i,134,234}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,12,123,134} {i,12,123,234} {i,123,134,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {4} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "14", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,123} {i,14} {3,i,123} {4,i,14} {i,12,123} {2,i,12,123} {1,i,12,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,14,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,14} {3,i,123} {4,i,14} {i,12,14,123}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,14,123}); U_{12} := U_{i,14,123} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,14} {3,i,123} {4,i,14} {i,14,123}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "14", "23", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,14} {4,i,14} {i,12,123} {i,23,123} {3,i,23,123} {i,12,23,123} {1,i,12,14,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,14,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,23,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,14} {4,i,14} {i,12,123} {i,12,14,123} {i,12,23,123}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,123}); U_{12} := U_{i,123} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,14} {4,i,14} {i,14,123} {i,23,123}}",
+    "    [CGIK Thm 1.2] {3} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "2", "3", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,123} {i,34} {4,i,34} {i,12,123} {1,i,12,123} {2,i,12,123} {3,i,34,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 3, Tk(3) = Tk({i,34,123})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,34} {4,i,34} {i,34,123} {2,i,12,123}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({2,i,123}); U_{12} := U_{2,i,123} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {2,i,123} {4,i,34} {i,34,123}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "2", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,123} {i,34} {4,i,34} {i,12,123} {i,34,123} {1,i,12,123} {2,i,12,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,34} {4,i,34} {i,34,123} {2,i,12,123}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({2,i,123}); U_{12} := U_{2,i,123} keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {2,i,123} {4,i,34} {i,34,123}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "23", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,234} {i,12,123} {i,24,234} {i,34,234} {1,i,12,123} {i,23,123,234} {i,24,34,234} {i,23,34,123,234} {i,12,23,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,234} {i,12,123} {i,123,234} {i,24,234} {i,34,234} {i,24,34,234} {i,34,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "23", "234", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,34,234} {1,i,12,123} {4,i,34,234} {i,23,123,234} {i,12,23,123,234} {i,23,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,34,234} {4,i,34,234} {i,12,123,234} {i,34,123,234}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {4,i,34} {i,12,123} {i,34,123}}",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,24} {4,i,24} {i,12,123} {i,23,123} {1,i,12,123} {3,i,23,123} {i,12,23,24,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,24} {4,i,24} {i,23,123} {3,i,23,123} {i,12,23,24,123}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,23,24,123}); U_{12} := U_{i,23,24,123} keeps every atom",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,23}); U_{123} := U_{i,23} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,23} {i,24} {3,i,23} {4,i,24} {i,23,24}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "23", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,34} {4,i,34} {i,12,123} {i,23,123} {1,i,12,123} {i,12,23,123} {i,23,34,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,34} {4,i,34} {i,23,123} {i,12,23,123} {i,23,34,123}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {123}, Tk({123}) = Tk({i,23}); U_{123} := U_{i,23} keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,23} {i,34} {4,i,34} {i,12,23} {i,23,34}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "234", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,123,234} {i,24,234} {1,i,12,123} {3,i,123,234} {4,i,24,234} {i,12,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,24,234} {3,i,123,234} {4,i,24,234} {i,12,24,123,234}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,24,123,234}); U_{12} := U_{i,24,123,234} keeps every atom",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,24} {3,i,123} {4,i,24} {i,24,123}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,234} {i,12,123} {i,123,234} {i,24,234} {i,34,234} {1,i,12,123} {i,24,34,234} {i,34,123,234} {i,12,24,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,234} {i,12,123} {i,123,234} {i,24,234} {i,34,234} {i,24,34,234} {i,34,123,234} {i,12,24,123,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "234", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,234} {4,i,234} {i,12,123} {i,123,234} {1,i,12,123} {3,i,123,234} {i,12,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,234} {4,i,234} {i,12,123} {i,123,234} {3,i,123,234} {i,12,123,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "234", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,12,123} {i,123,234} {i,34,234} {1,i,12,123} {4,i,34,234} {i,12,123,234} {i,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,34,234} {4,i,34,234} {i,12,123,234} {i,34,123,234}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,34} {4,i,34} {i,12,123} {i,34,123}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "123", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,123} {i,24} {3,i,123} {4,i,24} {i,12,123} {1,i,12,123} {i,12,24,123}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,24} {3,i,123} {4,i,24} {i,12,24,123}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,24,123}); U_{12} := U_{i,24,123} keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,24} {3,i,123} {4,i,24} {i,24,123}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "13", "14", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,12} {i,13} {i,14} {2,i,12} {3,i,13} {4,i,14} {1,i,12,13,14}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13,14})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,13} {i,14} {3,i,13} {4,i,14} {i,12,13,14}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,13,14}); U_{12} := U_{i,13,14} keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,13} {i,14} {3,i,13} {4,i,14} {i,13,14}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "13", "2", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,12} {i,13} {i,24} {3,i,13} {4,i,24} {1,i,12,13} {2,i,12,24}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13})",
+    "  [Wheels Prop 6.3] delete redundant neuron 2, Tk(2) = Tk({i,12,24})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 3, psi = {i,13}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,12} {i,13} {i,24} {4,i,24} {i,12,13} {i,12,24}}",
+    "      [CGIK Thm 1.2] {3} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "13", "2", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,12} {i,13} {i,34} {2,i,12} {4,i,34} {i,13,34} {1,i,12,13}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,13})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,12} {i,13} {i,34} {4,i,34} {i,12,13} {i,13,34}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "134", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 7,
+  "code": "{{i,12} {i,134} {2,i,12} {3,i,134} {4,i,134} {1,i,12,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,12,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,12} {i,134} {3,i,134} {4,i,134} {i,12,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "23", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,12} {i,234} {1,i,12} {i,23,234} {i,24,234} {i,34,234} {i,23,34,234} {i,24,34,234} {i,12,23,24,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,12} {i,234} {i,23,234} {i,24,234} {i,34,234} {i,23,34,234} {i,24,34,234} {i,12,23,24,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "23", "24", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,12} {i,23} {i,24} {1,i,12} {3,i,23} {4,i,24} {i,12,23,24}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,23} {i,24} {3,i,23} {4,i,24} {i,12,23,24}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {12}, Tk({12}) = Tk({i,23,24}); U_{12} := U_{i,23,24} keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,23} {i,24} {3,i,23} {4,i,24} {i,23,24}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "23", "34", "4"],
+  "nerve": "missing edge",
+  "neurons": 6,
+  "codewords": 8,
+  "code": "{{i,12} {i,23} {i,34} {1,i,12} {4,i,34} {i,12,23} {i,23,34}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,12} {i,23} {i,34} {4,i,34} {i,12,23} {i,23,34}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "12", "234", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 6,
+  "codewords": 7,
+  "code": "{{i,12} {i,234} {1,i,12} {3,i,234} {4,i,234} {i,12,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,12}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,12} {i,234} {3,i,234} {4,i,234} {i,12,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "134", "2", "3", "4"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 8,
+  "code": "{{i,123,124} {i,123,134} {i,124,134} {2,i,123,124} {3,i,123,134} {4,i,124,134} {1,i,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,123,124,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,134} {i,124,134} {3,i,123,134} {4,i,124,134} {i,123,124,134}} is contained in the code",
+    "      [redundant neuron, top-dim (report Sec 3.4)] delete {134}, Tk({134}) = Tk(i); U_{134} := U_i keeps every atom",
+    "        [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "134", "2", "34"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {2,i,123,124} {i,34,123,134} {i,34,124,134} {1,i,123,124,134}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron 1, Tk(1) = Tk({i,123,124,134})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 2, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,134} {i,123,124} {i,123,134} {i,124,134} {i,34,134} {i,123,124,134} {i,34,123,134} {i,34,124,134}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {2} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "134", "23", "24"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,23,123,134} {i,24,124,134} {1,i,123,124,134} {i,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {123,124}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["1", "123", "124", "134", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,123,124} {i,123,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {1,i,123,124,134} {i,23,24,123,124} {i,23,34,123,134} {i,24,34,124,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 2"
+},
+{
+  "types": ["1", "123", "124", "2", "3", "4"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124} {1,i,123,124} {2,i,123,124}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123} {i,124} {3,i,123} {4,i,124} {2,i,123,124}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete 2, Tk(2) = Tk({i,123,124}); U_2 := U_{i,123,124} keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "23", "234", "24", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,124} {i,34,234} {1,i,123,124} {i,23,123,234} {i,24,124,234} {i,23,34,123,234} {i,24,34,124,234} {i,23,24,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "  [Wheels Prop 6.3] delete redundant neuron {24}, Tk({24}) = Tk({i,124,234})",
+    "    [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "      [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "      [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "23", "234", "34"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,124} {i,124,234} {i,34,234} {1,i,123,124} {i,23,123,234} {i,34,124,234} {i,23,123,124,234} {i,23,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "234", "3", "4"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 8,
+  "code": "{{i,123,124} {i,123,234} {i,124,234} {1,i,123,124} {3,i,123,234} {4,i,124,234} {i,123,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.10(i)] C_min(Delta) = {{i,123,234} {i,124,234} {3,i,123,234} {4,i,124,234} {i,123,124,234}} is contained in the code",
+    "    [redundant neuron, top-dim (report Sec 3.4)] delete {234}, Tk({234}) = Tk(i); U_{234} := U_i keeps every atom",
+    "      [Wheels Thm 3.8 + Prop 6.13] 5 neurons, no local obstruction and no wheel frame: {{i,123} {i,124} {3,i,123} {4,i,124} {i,123,124}}",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "124", "234", "34"],
+  "nerve": "L26",
+  "neurons": 6,
+  "codewords": 10,
+  "code": "{{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {1,i,123,124} {i,123,124,234} {i,34,123,234} {i,34,124,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123,124}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,234} {i,123,124} {i,123,234} {i,124,234} {i,34,234} {i,123,124,234} {i,34,123,234} {i,34,124,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "23", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {1,i,123} {i,24,234} {i,34,234} {i,23,123,234} {i,24,34,234} {i,23,24,123,234} {i,23,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.3] delete redundant neuron {23}, Tk({23}) = Tk({i,123,234})",
+    "  [Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123}: ambient code top-dimensionally convex, embedded code convex",
+    "    [Wheels Lemma 6.9] {{i,123} {i,234} {i,123,234} {i,24,234} {i,34,234} {i,24,123,234} {i,24,34,234} {i,34,123,234}} is max-intersection-complete",
+    "    [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["1", "123", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 6,
+  "codewords": 10,
+  "code": "{{i,123} {i,234} {1,i,123} {i,123,234} {i,24,234} {i,34,234} {i,24,123,234} {i,24,34,234} {i,34,123,234}}",
+  "verdict": "convex",
+  "certificate": [
+    "[Wheels Prop 6.8 (as proved)] decomposition phi = 1, psi = {i,123}: ambient code top-dimensionally convex, embedded code convex",
+    "  [Wheels Lemma 6.9] {{i,123} {i,234} {i,123,234} {i,24,234} {i,34,234} {i,24,123,234} {i,24,34,234} {i,34,123,234}} is max-intersection-complete",
+    "  [CGIK Thm 1.2] {1} is max-intersection-complete"
+  ]
+},
+{
+  "types": ["12", "123", "124", "13", "134", "14", "23", "24"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,13,23,123,134} {i,14,24,124,134} {i,12,23,24,123,124} {i,12,13,14,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["12", "123", "124", "13", "134", "14", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 10,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,14,124,134} {i,12,23,24,123,124} {i,13,23,34,123,134} {i,14,24,34,124,134} {i,12,13,14,123,124,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 33"
+},
+{
+  "types": ["12", "123", "124", "13", "134", "23", "24"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,124,134} {i,23,123} {i,24,124} {i,12,123,124} {i,13,123,134} {i,24,124,134} {i,13,23,123,134} {i,12,13,123,124,134} {i,12,23,24,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({23}, {12}, {24}, {134}; witnesses {123}, {124})"
+},
+{
+  "types": ["12", "123", "124", "13", "134", "23", "24", "34"],
+  "nerve": "L26",
+  "neurons": 9,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,134} {i,124,134} {i,23,123} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,24,34,124,134} {i,12,13,123,124,134} {i,12,23,24,123,124} {i,13,23,34,123,134}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 21"
+},
+{
+  "types": ["12", "123", "124", "13", "134", "24", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,124} {i,134} {i,124,134} {i,24,124} {i,34,134} {i,12,123,124} {i,13,123,134} {i,12,24,123,124} {i,13,34,123,134} {i,24,34,124,134} {i,12,13,123,124,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({24}, {124,134}, {34}, {123}; witnesses {124}, {134})"
+},
+{
+  "types": ["12", "123", "124", "13", "14", "23", "24"],
+  "nerve": "missing edge",
+  "neurons": 8,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,13,123} {i,14,124} {i,23,123} {i,24,124} {i,12,123,124} {i,13,23,123} {i,14,24,124} {i,12,13,14,123,124} {i,12,23,24,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 04"
+},
+{
+  "types": ["12", "123", "124", "13", "14", "234"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,124} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,12,123,124} {i,13,123,234} {i,14,124,234} {i,12,123,124,234} {i,12,13,14,123,124}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {12}, {14}, {234}; witnesses {123}, {124})"
+},
+{
+  "types": ["12", "123", "124", "13", "14", "234", "34"],
+  "nerve": "L26",
+  "neurons": 8,
+  "codewords": 14,
+  "code": "{{i,123} {i,124} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,14,124} {i,34,234} {i,12,123,124} {i,12,123,124,234} {i,13,34,123,234} {i,14,34,124,234} {i,12,13,14,123,124}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 9"
+},
+{
+  "types": ["12", "123", "124", "13", "234", "34"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,123,234} {i,124,234} {i,13,123} {i,34,234} {i,12,123,124} {i,34,124,234} {i,12,123,124,234} {i,12,13,123,124} {i,13,34,123,234}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({13}, {123,234}, {34}, {124}; witnesses {123}, {234})"
+},
+{
+  "types": ["12", "123", "13", "234", "24", "34"],
+  "nerve": "missing edge",
+  "neurons": 7,
+  "codewords": 12,
+  "code": "{{i,123} {i,234} {i,12,123} {i,123,234} {i,13,123} {i,24,234} {i,34,234} {i,12,13,123} {i,24,34,234} {i,12,24,123,234} {i,13,34,123,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "Lemma Z (18) CODE 01"
+},
+{
+  "types": ["12", "123", "134", "14", "234"],
+  "nerve": "L26",
+  "neurons": 6,
+  "codewords": 12,
+  "code": "{{i,123} {i,134} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,12,123,234} {i,123,134,234} {i,14,134,234} {i,12,14,123,134}}",
+  "verdict": "sprocket",
+  "sprocket_in_B": "({12}, {123,134}, {14}, {234}; witnesses {123}, {134})"
+},
+{
+  "types": ["12", "123", "134", "14", "234", "24"],
+  "nerve": "L26",
+  "neurons": 7,
+  "codewords": 14,
+  "code": "{{i,123} {i,134} {i,234} {i,12,123} {i,123,134} {i,123,234} {i,134,234} {i,14,134} {i,24,234} {i,123,134,234} {i,12,14,123,134} {i,12,24,123,234} {i,14,24,134,234}}",
+  "verdict": "remaining",
+  "B_max_intersection_complete": true,
+  "data_file_code": "front obstruction (40) CODE 1"
+}
+]
+}

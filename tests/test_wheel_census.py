@@ -61,7 +61,7 @@ def brute_force(words):
             if any(
                 tk(s1 | t) <= tk(r1) and tk(s3 | t) <= tk(r3)
                 and tk(t) <= tk(r1) | tk(r3)
-                and tk(r1 | r3 | t) == tk(s2)
+                and tk(r1 | r3 | t) <= tk(s2)
                 for r1, r3 in product(faces, repeat=2)
             ):
                 sprockets += 1
@@ -73,3 +73,4 @@ def test_counts_match_brute_force(words):
     got = census("X", words)["counts"]
     want = brute_force(words)
     assert {k: got[k] for k in want} == want
+

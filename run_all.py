@@ -24,6 +24,5 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     else:
         get_wheelscode.download()
-        for script in sorted(glob.glob(os.path.join(REPO, "scripts", "0*.py"))):
-            run(script)
-            
+        for script in ("enumerate_apex_links.py", "classify_l28_codes.py", "check_nonconvexity_certificates.py", "check_wheel_census.py", "check_convex_realizations.py", "check_split_cover_family.py", "check_absorption_census.py"):
+            run(os.path.join(REPO, "scripts", script))

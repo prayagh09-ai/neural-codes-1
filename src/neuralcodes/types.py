@@ -7,6 +7,7 @@ same type behave identically in the minimal code, so one can be deleted
 without changing convexity. For L28, the occupied proper types determine
 the complex of the non-apex neurons.
 
+Paper: Section 3.1.1, Lemmas 3.1–3.2 and Theorem 3.3.
 Report: Section 3.
 """
 
@@ -23,7 +24,7 @@ S4 = tuple(permutations(FACET_INDICES))
 
 
 def type_label(t):
-    """Name a neuron by its type, such as {1, 2, 4} as "124"."""
+    """Format a type such as {1, 2, 4} as "124"."""
     return "".join(str(j) for j in sorted(t))
 
 

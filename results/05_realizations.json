@@ -107,7 +107,7 @@
    "extra": [],
    "sets_nonempty": true
   },
-  "stick y thickened to |y|<1/10": {
+  "stick y thickened to |w|<1/10": {
    "planes": 21,
    "faces_by_dim": [
     541,

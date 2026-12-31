@@ -86,9 +86,6 @@ class NeuralCode:
         sigma = frozenset(sigma)
         return sum(1 << i for i, c in enumerate(self._index) if sigma <= c)
 
-    def in_complex(self, sigma):
-        return any(frozenset(sigma) <= m for m in self.maximal)
-
     def restrict(self, neurons):
         """Restrict the code to neurons. See the wheels paper, Section 6."""
         chi = frozenset(neurons)

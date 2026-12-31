@@ -1,10 +1,10 @@
 """Simplicial complexes, links, homology and contractibility certificates.
 
-Faces are frozensets of vertices. A complex contains all its faces, including
-the empty face. Homology uses exact integer elimination.
-
-A collapse sequence certifies contractibility and nonzero reduced homology
-certifies non-contractibility. Other cases are undecided.
+Summary
+-------
+A collapse sequence certifies contractibility, and nonzero reduced homology
+certifies non-contractibility. Other cases are undecided. Homology uses
+exact integer elimination.
 """
 
 from collections import defaultdict

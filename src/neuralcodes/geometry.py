@@ -1,14 +1,12 @@
-"""Exact checks of convex polyhedral realizations over the rationals.
+"""Exact checks of convex polyhedral realizations.
 
-Plain words summary
--------------------
-Strict linear inequalities divide space into faces. Each face has a
-fixed set of active regions, so listing the faces gives every codeword
-without sampling.
+Summary
+-------
+Strict linear inequalities divide space into faces, and listing the faces
+gives every codeword without sampling. The search uses exact rational
+arithmetic.
 
-The search uses exact rational arithmetic and Fourier-Motzkin elimination.
-It checks completeness using an Euler relation and unique sign vectors.
-See report Section 2.
+Report Section 2.
 """
 
 from collections import namedtuple

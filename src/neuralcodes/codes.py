@@ -1,13 +1,12 @@
 """Neural codes, simplicial complexes, trunks and minimal codes.
 
-See the paper, Section 2.1. A code is a set of frozenset codewords
-containing the empty word. Its simplicial complex contains every subset
-of its codewords. A trunk contains the codewords containing a given set.
+Summary
+-------
+A code is a set of codewords containing the empty word. A trunk contains
+the codewords containing a given set. The minimal code contains the facets,
+mandatory faces and empty set.
 
-The minimal code contains the facets, mandatory faces and empty set.
-A nonempty face is mandatory when its link is not contractible.
-
-Codewords can be written compactly with parse_code("123 1246 145 356 12 14 3 5 6").
+Paper Section 2.1.
 """
 from itertools import combinations
 

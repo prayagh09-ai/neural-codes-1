@@ -1,20 +1,12 @@
-"""Published sufficient conditions for convexity, combined into a certifier.
+"""Published sufficient conditions for convexity.
 
-Plain words summary
--------------------
-The certifier applies published results recursively and returns a certificate
-tree. None means not certified, not non-convex.
+Summary
+-------
+The certifier applies published results recursively and returns a
+certificate tree. None means not certified, which does not mean
+non-convex. Set extended=False to omit the two rules added by the report.
 
-The rules use max-intersection completeness (Cruz-Giusti-Itskov-Kronholm,
-Theorem 1.2), at most five neurons (Wheels Theorem 3.8), redundant neurons
-(Wheels Definition 6.2(2) and Proposition 6.3), and decompositions (Wheels
-Definition 6.4 and Proposition 6.8). For decompositions the top-dimensional
-hypothesis is applied to the ambient code as in the proof. See report Section
-3.4 for this distinction from the printed statement.
-
-Top-dimensional tests use Wheels Lemmas 6.9 and 6.10(i), Theorem 3.8,
-Proposition 6.13 and report Section 3.4. Set extended=False to omit the
-two extra rules added by the report.
+Report Section 3.4.
 """
 from collections import namedtuple
 from itertools import combinations

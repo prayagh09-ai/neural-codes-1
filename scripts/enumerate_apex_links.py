@@ -1,7 +1,11 @@
 """Enumerate the 606 apex links of type-reduced minimal L28 codes.
 
-Report Section 3.3. Writes results/01_enumerate.json.
-Run from the repository root with python scripts/enumerate_apex_links.py.
+Summary
+-------
+Run the script from the repository root. It writes
+results/01_enumerate.json.
+
+Report Section 3.3.
 """
 import json
 import os

@@ -1,7 +1,7 @@
 """Split-cover certificates and the Example 3.22 family.
 
-Plain words summary
--------------------
+Summary
+-------
 A split-cover certificate forces a crossing that contradicts the pinch
 lemma, proving that a code is not convex. Four witness codewords identify
 the convex members of the Example 3.22 family.

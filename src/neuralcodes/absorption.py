@@ -11,7 +11,7 @@ Paper Section 4.5, Lemma 4.9.
 Report Lemma 8.1.
 """
 from collections import deque
-from itertools import combinations
+from itertools import combinations, product
 
 from .codes import NeuralCode
 
@@ -132,8 +132,7 @@ class _LiteralSearch:
             self.violating[v] = pairs
 
     def _rule_fails(self, vp, vm, vq):
-        bad = self.violating[vm]
-        return any((a, b) in bad or (b, a) in bad for a in vp for b in vq)
+        return not self.violating[vm].isdisjoint(product(vp, vq))
 
     def _extends(self, seq, w):
         """``seq`` admissible; is ``seq + [w]`` admissible?  Checks the triples involving ``w``."""

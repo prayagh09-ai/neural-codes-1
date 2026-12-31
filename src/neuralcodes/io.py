@@ -1,8 +1,9 @@
-"""Read the supplementary code lists in ``data/``.
+"""Read the supplementary code lists in data/.
 
-Each code has a header and a line of codewords written as ``{a,b,c}``.
-In the 18-code list, neurons are named by type and ``i`` is the apex.
-In the 40-code list, labels are integers and ``0`` is the apex.
+Summary
+-------
+Each code has a header and a line of codewords. The apex neuron is i in
+the 18-code list and 0 in the 40-code list.
 """
 import os
 import re

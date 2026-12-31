@@ -1,7 +1,11 @@
 """Count wheels in the census and controls.
 
-Report: Sections 6 and 7.
-Writes results/04_no_wheel.json. Use --reference to compare earlier output.
+Summary
+-------
+The script writes results/04_no_wheel.json. Use --reference to compare
+earlier output.
+
+Report Sections 6 and 7.
 """
 
 import argparse

@@ -1,8 +1,12 @@
 """Classify the 253 minimal L28 codes with contractible apex links.
 
-Report Section 3.4. Run enumerate_apex_links.py first.
-Writes results/02_classify.json.
-Expected 80 sprocket, 115 convex and 58 remaining.
+Summary
+-------
+Run enumerate_apex_links.py first. The script writes
+results/02_classify.json. The expected counts are 80 sprocket, 115 convex
+and 58 remaining.
+
+Report Section 3.4.
 """
 import json
 import os

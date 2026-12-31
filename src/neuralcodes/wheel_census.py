@@ -1,5 +1,7 @@
 """Count partial wheels and sprockets using trunk classes.
 
+Summary
+-------
 Faces with the same trunk are interchangeable. The census counts ordered
 tuples by trunk class and multiplies by class sizes.
 

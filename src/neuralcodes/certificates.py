@@ -1,24 +1,13 @@
 r"""Non-convexity certificates for Lemma Z and the front obstruction.
 
-Paper: Section 4.1.2, Lemma 4.2 (Lemma Z), and Section 4.2.2,
-Theorem 4.3 (front obstruction). The core code is in Section 4.2.1.
-Report: Lemma 4.2 and Theorem 5.1.
-
-Plain words summary
--------------------
+Summary
+-------
 Both certificates use trunk identities to rule out convex realizations.
-The search compares distinct trunks of faces, including the empty face, and
-counts tuples of trunks. Each slot is reported by its smallest face.
-Trunks are bitmasks, so intersections use bitwise AND.
+The search compares trunks of faces as bitmasks. The core code C_0
+satisfies the front conditions, and each of the 40 codes restricts to it.
 
-Lemma Z uses ordered single-neuron slots. The relabelings ``(a,b) <-> (a',b')``
-and ``(k3,a,a') <-> (k4,b,b')`` generate a group of order four.
-The front obstruction uses three pairwise-intersecting sticks and three lobes
-with a common point away from the sticks.
-
-The core code ``C_0`` satisfies the front conditions with ``sigma = {1}``.
-Each of the 40 codes restricts to ``C_0`` on the apex and the six neurons of a
-singleton front certificate. ``B_0`` is the induced code on the six non-apex neurons.
+Paper Section 4.1.2, Lemma 4.2 and Section 4.2.2, Theorem 4.3.
+Report Lemma 4.2 and Theorem 5.1.
 """
 
 from collections import namedtuple

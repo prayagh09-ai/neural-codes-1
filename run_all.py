@@ -3,7 +3,6 @@
     python run_all.py           scripts 01 to 07 (downloads the published census if it is missing)
     python run_all.py --test    only the fast checks on published examples
 """
-import glob
 import os
 import subprocess
 import sys

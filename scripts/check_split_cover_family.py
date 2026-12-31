@@ -1,7 +1,11 @@
 """Check the split-cover certificate and the Example 3.22 family.
 
-Paper: Section 4.4, Theorem 4.7. Report: Section 7.
-Writes results/06_splitcover.json.
+Summary
+-------
+The script writes results/06_splitcover.json.
+
+Paper Section 4.4, Theorem 4.7.
+Report Section 7.
 """
 
 import json

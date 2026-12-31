@@ -1,7 +1,12 @@
 """Check open convex realizations of B_0 and four split-cover witnesses.
 
-Paper: Sections 4.2.1 and 4.4. Report: Sections 5.3, 7 and 10.
-Writes results/05_realizations.json.
+Summary
+-------
+The script checks each realization exactly and writes
+results/05_realizations.json.
+
+Paper Sections 4.2.1 and 4.4.
+Report Sections 5.3, 7 and 10.
 """
 
 import json

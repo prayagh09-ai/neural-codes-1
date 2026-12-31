@@ -1,20 +1,13 @@
-"""Input/output for the wheel census :mod:`neuralcodes.wheel_census` (Section 6 of the report).
+"""Input and output for the wheel census.
 
-Paper: Section 4.5 (Application to the wheels census).
+Summary
+-------
+Codes are encoded as bitmasks for the census, and the results are decoded
+back to neuron labels. The counts do not depend on how neurons are numbered
+or codewords are ordered.
 
-Codes are written as bitmasks::
-
-    code <label> <n_neurons> <n_codewords> <apex_mask>
-    <codeword mask 1> ... <codeword mask m>
-
-and the census reports one ``CODE <label> KEY=value ...`` summary line per code, one
-``SPROCKET <label> s1 s2 s3 t rho1=.. rho3=..`` line per sprocket tuple and, with
-``-v``, ``RIM <label> t count`` lines.  This module encodes
-:class:`~neuralcodes.codes.NeuralCode` objects (or any iterable of codewords),
-runs the census and decodes the masks back to neuron labels.
-
-The census counts do not depend on how neurons are numbered or codewords ordered.
-Only the decoded tuples do, which is why :class:`Encoding` keeps the neuron order.
+Paper Section 4.5.
+Report Section 6.
 """
 from .wheel_census import census
 

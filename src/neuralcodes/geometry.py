@@ -22,7 +22,7 @@ def _sign(x):
 
 
 def _dot(u, v):
-    return sum((a * b for a, b in zip(u, v)), Fraction(0))
+    return sum((a * b for a, b in zip(u, v) if a and b), Fraction(0))
 
 
 def _axpy(alpha, x, y):

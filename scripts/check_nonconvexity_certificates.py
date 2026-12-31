@@ -1,8 +1,12 @@
 """Check non-convexity certificates on census and control codes.
 
-Paper: Section 4.1.2, Lemma 4.2 and Section 4.2.2, Theorem 4.3.
-Report: Sections 4.3, 5.3 and 10.
-Writes results/03_certificates.json.
+Summary
+-------
+The script tests Lemma Z and the front obstruction and writes
+results/03_certificates.json.
+
+Paper Section 4.1.2, Lemma 4.2 and Section 4.2.2, Theorem 4.3.
+Report Sections 4.3, 5.3 and 10.
 """
 import ast
 import json

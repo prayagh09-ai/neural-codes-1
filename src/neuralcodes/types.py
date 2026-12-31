@@ -1,14 +1,13 @@
 """Neuron types and the reduction of minimal L28 codes to 606 complexes.
 
-Plain words summary
--------------------
-A neuron's type records which maximal codewords contain it. Neurons of the
-same type behave identically in the minimal code, so one can be deleted
-without changing convexity. For L28, the occupied proper types determine
-the complex of the non-apex neurons.
+Summary
+-------
+Neurons of the same type behave identically in the minimal code, so one can
+be deleted without changing convexity. For L28, the occupied proper types
+determine the complex of the non-apex neurons.
 
-Paper: Section 3.1.1, Lemmas 3.1–3.2 and Theorem 3.3.
-Report: Section 3.
+Paper Section 3.1.1, Lemmas 3.1 and 3.2 and Theorem 3.3.
+Report Section 3.
 """
 
 from itertools import combinations, permutations

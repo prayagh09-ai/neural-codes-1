@@ -1,8 +1,12 @@
 """Check the absorption rule on the published Wheels census.
 
-Paper: Section 4.5, Lemma 4.9. Report: Section 8.
-Reads the four census files and writes results/07_census.json.
+Summary
+-------
+The script reads the four census files and writes results/07_census.json.
 The --fast option skips the literal cross-check.
+
+Paper Section 4.5, Lemma 4.9.
+Report Section 8.
 """
 
 import ast

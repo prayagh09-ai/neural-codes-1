@@ -85,10 +85,6 @@ def reduced_homology(faces):
     return {d: group_name(len(by_dim[d]) - len(factors[d]) - len(factors[d + 1]), [x for x in factors[d + 1] if x > 1]) for d in range(top + 1)}
 
 
-def has_nonzero_homology(faces):
-    return any(g != "0" for g in reduced_homology(faces).values())
-
-
 def find_collapses(faces, tries=50, seed=0):
     """Search for a collapse sequence to one vertex with seeded restarts."""
     base = {f for f in faces if f}

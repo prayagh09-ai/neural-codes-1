@@ -1,16 +1,12 @@
 """Partial wheels, sprockets and wheel frames.
 
-Plain words summary
--------------------
-A wheel has three spokes meeting at a hub and a rim that meets each
-spoke but misses the hub. A sprocket adds witnesses that force a segment
-through the second spoke, so a code with a sprocket is not convex.
+Summary
+-------
+A wheel has three spokes meeting at a hub and a rim that meets each spoke
+but misses the hub. A sprocket adds witnesses that force a segment through
+the second spoke, so a code with a sprocket is not convex.
 
-The search uses trunk bitmasks. Wheel frames are used by convexity.py.
-See Wheels Definitions 4.2, 4.4 and 4.14 and Theorem 3.8, and the
-2025 paper Definition 2.16 and Lemma 2.18.
-Paper Section 4.3, Wheel exclusion.
-Wheels are due to Ruys de Perez, Matusevich and Shiu.
+Paper Section 4.3.
 """
 
 from collections import namedtuple

@@ -1,73 +1,14 @@
-r"""
-The absorption criterion (report, Lemma 8.1), decided by breadth-first search.
-Paper: Section 4.5, Lemma 4.9 (absorption rule).
+r"""The absorption criterion for non-convexity.
 
-Plain words: walk along a straight segment through a convex realization and
-write down the codewords you pass.  Lemma 8.1 says the resulting sequence must obey
-three rules.  If, for some pair of codewords, *no* sequence obeying the rules
-connects them, the code cannot be convex.  This module searches all such sequences
-exactly, with no bound on their length or on the sets ``mu`` in the rule.
+Summary
+-------
+A segment through a convex realization passes through a sequence of
+codewords that must obey three rules. If no such sequence joins some
+pair of codewords, the code is not convex. A breadth-first search
+checks every pair exactly.
 
-Example: for C = {∅, {1}, {2}, {1, 2}}, the sequence
-{1}, {1, 2}, {2} is admissible. Consecutive words are comparable,
-the endpoints have empty intersection, and the absorption rule holds.
-Finding a sequence does not by itself prove the code is convex.
-
-Symbols:
-C: the neural code, a set of codewords.
-v_i: the codeword at position i; i, m, j: positions in the sequence.
-alpha, beta: neurons; mu: a subset of the middle word v_m.
-Tk(sigma): the set of codewords in C containing sigma.
-sigma: a set of neurons; ∅: the empty set.
-⊆ means subset; ∩ means intersection; ∪ means union; ∈ means membership.
-U_j: the convex open set for neuron j in a realization.
-
-Technical statement.  For a code ``C`` call a sequence ``v_0, ..., v_k`` of codewords
-*admissible* if
-
-(a) consecutive codewords are comparable (``v_t ⊆ v_{t+1}`` or ``v_{t+1} ⊆ v_t``);
-(b) ``v_i ∩ v_j ⊆ v_m`` whenever ``i < m < j``;
-(c) (absorption rule) if ``alpha ∈ v_i``, ``beta ∈ v_j``, ``mu ⊆ v_m`` with
-    ``i <= m <= j`` and ``Tk(mu ∪ {alpha}) = Tk(mu ∪ {beta}) ≠ ∅``, then
-    ``alpha, beta ∈ v_m``.
-
-The codewords met along a segment of a convex realization, after loop erasure, form
-an admissible sequence (Lemma 8.1; comparability is [JLY, Lemma 2.1], (b) is
-convexity of each ``U_j``, and (c) is the absorption lemma, Lemma 4.1, combined
-with [Wheels, Lemma 4.1] = Lemma 2.1 of the report).  Property (b) holds for every
-pair ``i < j`` along a segment, and it is imposed here in that form, as in the
-author's verified implementations.  The code is *flagged* when some ordered pair
-``(sigma, tau)`` of codewords (the empty codeword included) is joined by no
-admissible sequence; a flagged code is not convex.
-
-Search state.  All three conditions are inherited by subsequences, and loop
-erasure of a walk keeps consecutive codewords comparable, so it suffices to search
-walks (repeats allowed).  What a prefix ``v_0, ..., v_j`` imposes on the codewords
-that may follow is determined by
-
-* ``cur = v_j``, for (a);
-* ``W = v_0 ∪ ... ∪ v_j``, the neurons seen so far;
-* ``F``, the neurons forbidden from all later codewords.
-
-Derivation of ``F``.  For (b), a later codeword must avoid every neuron of
-``v_i \ v_m`` with ``i < m``, i.e. the neurons *dropped* when ``v_m`` was appended:
-``W_{m-1} \ v_m``.  For (c), note first that if ``alpha ∈ v_m`` the conclusion holds
-automatically: ``mu ∪ {alpha} ⊆ v_m`` puts ``v_m`` in ``Tk(mu ∪ {alpha}) =
-Tk(mu ∪ {beta})``, hence ``beta ∈ v_m``; symmetrically for ``beta``.  So a violation
-needs ``alpha, beta ∉ v_m``, which forces ``i < m < j``, and the antecedent is
-symmetric in ``alpha, beta``.  Hence when ``v_m`` is appended, every neuron in
-``forbid(v_m, alpha) = {beta : ∃ mu ⊆ v_m, Tk(mu ∪ {alpha}) = Tk(mu ∪ {beta}) ≠ ∅}``
-for a dropped ``alpha ∈ W_{m-1} \ v_m`` becomes forbidden for good.  (Taking
-``mu = ∅`` shows ``alpha ∈ forbid(v_m, alpha)``, so this already contains the (b)
-update.)  Appending ``w`` to state ``(cur, W, F)`` is allowed iff ``w`` is
-comparable with ``cur`` and ``w ∩ F = ∅``, and leads to
-``(w, W ∪ w, F ∪ ⋃_{alpha ∈ W \ w} forbid(w, alpha))``.  There are finitely many
-states, so the breadth-first search terminates and is exact.
-
-:func:`unreachable_pairs_literal` is an independent second implementation: it
-enumerates explicit simple sequences and checks (a)-(c) literally on every triple
-of positions involving the new element.  It is slower and is used for
-cross-checking.
+Paper Section 4.5, Lemma 4.9.
+Report Lemma 8.1.
 """
 from collections import deque
 from itertools import combinations
